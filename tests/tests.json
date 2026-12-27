@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Pin a national cyber agency for later",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "country watchlist",
+      "local browser persistence",
+      "country directory"
+    ],
+    "description": "Verifies a visitor can pin a country and retain it after refreshing the dashboard.",
+    "steps": [
+      "Choose India from the country selector",
+      "Select Pin country",
+      "Refresh the page"
+    ],
+    "expected": "India appears in My watchlist after the page reloads."
+  },
+  {
+    "name": "View the global attack map and its type guide",
+    "viewport": "desktop",
+    "covers": [
+      "embedded global attack map",
+      "provider attribution",
+      "attack type guide",
+      "map telemetry limits"
+    ],
+    "description": "Verifies the map includes its provider credit and clearly labelled common threat categories.",
+    "steps": [
+      "Open the Global signals section",
+      "Review the embedded map",
+      "Review the category guide and disclosure"
+    ],
+    "expected": "The map shows DDoS patterns, network scanning, brute-force attempts, and malware traffic as common provider categories, with a notice that these are not confirmed live incidents."
+  },
+  {
+    "name": "Use the country directory on mobile",
+    "viewport": "mobile",
+    "covers": [
+      "country search",
+      "official country agency links",
+      "mobile layout"
+    ],
+    "description": "Verifies country search remains usable on a mobile viewport.",
+    "steps": [
+      "Open Country sources from mobile navigation",
+      "Search for Japan",
+      "Review the national agency result"
+    ],
+    "expected": "Japan and JPCERT/CC appear in the filtered results."
+  },
+  {
+    "name": "Refresh the CISA vulnerability feed",
+    "viewport": "desktop",
+    "covers": [
+      "server-side CISA feed proxy",
+      "live catalog rendering",
+      "visible source failure and retry state"
+    ],
+    "description": "Verifies the dashboard requests the CISA catalog through its backend and gives a clear state when the upstream feed cannot be reached.",
+    "steps": [
+      "Open the dashboard",
+      "Use Refresh intelligence",
+      "Review the catalog status and table"
+    ],
+    "expected": "CISA vulnerability records load, or the dashboard displays a clear unavailable state and leaves the refresh action available."
+  }
+]

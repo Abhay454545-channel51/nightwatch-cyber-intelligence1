@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0d10" />
+    <meta
+      name="description"
+      content="Track CISA known exploited vulnerabilities, recent catalog additions, ransomware flags, aggregated threat-map context, and official cyber agencies in one public dashboard."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://nightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nightwatch Cyber Intelligence" />
+    <meta property="og:title" content="Nightwatch Cyber Intelligence | CISA KEV Dashboard" />
+    <meta
+      property="og:description"
+      content="Track CISA known exploited vulnerabilities, recent catalog additions, ransomware flags, aggregated threat-map context, and official cyber agencies in one public dashboard."
+    />
+    <meta property="og:url" content="https://nightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai/" />
+    <meta property="og:image" content="https://nightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai/assets/preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nightwatch Cyber Intelligence | CISA KEV Dashboard" />
+    <meta
+      name="twitter:description"
+      content="Track CISA known exploited vulnerabilities, recent catalog additions, ransomware flags, aggregated threat-map context, and official cyber agencies in one public dashboard."
+    />
+    <meta name="twitter:image" content="https://nightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai/assets/preview.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Nightwatch Cyber Intelligence",
+        "url": "https://nightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai/",
+        "description": "A public dashboard for CISA known exploited vulnerabilities, aggregated threat-map context, and official cyber agencies."
+      }
+    </script>
+    <title>Nightwatch Cyber Intelligence | CISA KEV Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      (function () {
+        function trackPageView() {
+          try {
+            var pixel = new Image();
+            var title = (document.title || '').slice(0, 160);
+            pixel.src =
+              'https://feed-pulse.com/api/track-pixel/ac40a897-9f98-4349-8062-ed82c9e5cf41?path=' +
+              encodeURIComponent(location.pathname || '/') +
+              '&title=' +
+              encodeURIComponent(title) +
+              '&host=' +
+              encodeURIComponent(location.host) +
+              '&ref=' +
+              encodeURIComponent(document.referrer || '');
+          } catch (error) {
+            // Keep analytics failures from affecting dashboard rendering.
+          }
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', trackPageView, {
+            once: true,
+          });
+        } else {
+          window.setTimeout(trackPageView, 80);
+        }
+      })();
+    </script>
+    <script type="module" src="./src/main.ts"></script>
+    <noscript>
+      <img
+        src="https://feed-pulse.com/api/track-pixel/ac40a897-9f98-4349-8062-ed82c9e5cf41?via=img&amp;nojs=1"
+        referrerpolicy="no-referrer-when-downgrade"
+        style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none;"
+        alt=""
+      />
+      <a href="https://feed-pulse.com/" target="_blank" rel="noopener">
+        Free traffic feed by FeedPulse
+      </a>
+    </noscript>
+  </body>
+</html>

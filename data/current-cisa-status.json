@@ -1,0 +1,10 @@
+{
+  "source": "AppDeploy backend CISA KEV endpoint",
+  "httpStatus": 200,
+  "capturedAt": "2026-12-25T08:42:20.196Z",
+  "title": "CISA Catalog of Known Exploited Vulnerabilities",
+  "catalogVersion": "2026.12.23",
+  "dateReleased": "2026-12-23T17:48:01.4745Z",
+  "count": 1867,
+  "note": "Metadata snapshot only. The running dashboard fetches the CISA catalog from the backend every minute."
+}
