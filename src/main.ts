@@ -1,5 +1,31 @@
-import { api } from '@appdeploy/client';
 import './styles.css';
+
+const API_BASE = 'https://api-v2.appdeploy.ai/app/nightwatch-cyber-intelligence-0119q6';
+
+const api = {
+  async get(
+    path: string,
+    config?: { params?: Record<string, string | number | boolean> },
+  ): Promise<{ data: unknown }> {
+    const url = new URL(`${API_BASE}${path}`);
+
+    for (const [key, value] of Object.entries(config?.params ?? {})) {
+      url.searchParams.set(key, String(value));
+    }
+
+    const response = await fetch(url.toString(), {
+      method: 'GET',
+      headers: { Accept: 'application/json' },
+    });
+
+    if (!response.ok) {
+      throw new Error(`API request failed: ${response.status}`);
+    }
+
+    return { data: await response.json() as unknown };
+  },
+};
+
 
 type Entry = {
   cveID: string;
@@ -25,9 +51,6 @@ type Country = {
 type DemoEvent = { signal: string; zone: string };
 
 const FEED = '/api/kev';
-const VISITOR_WIDGET_URL =
-  'https://feed-pulse.com/api/embed/traffic-feed.js?site_id=ac40a897-9f98-4349-8062-ed82c9e5cf41&w=280&bc=ffffff&tc=0A0A0A&brd=E5E7EB&hb=002FA7&hf=ffffff&lnk=002FA7&font=IBM+Plex+Sans&rows=4&poll=3000&lang=en&bstyle=minimal&nobot=1&v=15';
-type VisitorCountResponse = { count?: number };
 const demoEvents: DemoEvent[] = [
   { signal: 'Network scan pattern', zone: 'Sample zone A' },
   { signal: 'Credential spray pattern', zone: 'Sample zone B' },
@@ -438,8 +461,6 @@ function render(): void {
 '<p class="disclosure">These are common provider categories, not confirmation that each attack is happening right now. The provider says its map may include supplemental visualization data, so use it as context rather than an incident monitor.</p>' +
 '<div class="provider-links"><a class="provider-link" href="https://threatmap.checkpoint.com/" target="_blank" rel="noreferrer"><span>◌</span> Check Point map ↗</a><a class="provider-link" href="https://radar.cloudflare.com/" target="_blank" rel="noreferrer"><span>◉</span> Cloudflare Radar ↗</a></div>' +
 '</div></article></div></section>' +
-    '<section class="section" id="visitors"><div class="section-head"><div><div class="section-kicker">Nightwatch audience</div><h2 class="section-title">Visitor activity</h2><p class="section-sub">Recent FeedPulse activity, plus the number of visits recorded in the last 5 minutes.</p></div><span class="period-chip">LIVE · ~3 SEC</span></div>' +
-    '<article class="panel visitor-panel"><div class="visitor-body"><div class="visitor-copy"><div class="visitor-label"><i class="status-dot"></i> WEBSITE PRESENCE</div><div class="visitor-count-row"><strong class="visitor-count-number" id="visitor-count" aria-live="polite">—</strong><div class="visitor-count-copy"><span class="visitor-count-label">VISITS · LAST 5 MIN</span><span class="visitor-count-note">Bots excluded</span></div></div><h3 class="visitor-title">Live site traffic</h3><p class="visitor-description">FeedPulse’s feed shows recent visit activity.</p><a class="provider-link visitor-provider" href="https://feed-pulse.com/" target="_blank" rel="noreferrer">Traffic feed by FeedPulse ↗</a></div><div class="visitor-widget" id="visitor-widget" aria-label="FeedPulse recent site traffic and live visitor activity"><span class="visitor-loading">Connecting to live traffic feed…</span></div></div><div class="visitor-privacy">FeedPulse’s counter and page-view tracker receive browser requests. The page-view tracker sends this page’s path, title, host, and referrer. <a href="https://feed-pulse.com/privacy" target="_blank" rel="noreferrer">Read FeedPulse’s privacy details ↗</a></div></article></section>' +
     '<section class="section" id="vulnerabilities"><div class="section-head"><div><div class="section-kicker">Prioritized vulnerability intelligence</div><h2 class="section-title">Known exploited vulnerabilities</h2><p class="section-sub">CISA entries follow its publication schedule; this dashboard checks the feed every minute.</p></div><span class="period-chip">' +
     (state.items.length ? 'CATALOG LIVE' : 'LIVE FEED') +
     '</span></div>' +
@@ -488,47 +509,6 @@ function render(): void {
     '<footer class="footer"><strong>Nightwatch · Open-source signal desk</strong><span>Public feeds can be delayed or unavailable. No public dashboard sees every attack, and country attribution depends on source coverage.</span></footer></main></div></div>';
   updateClock();
   bindEvents();
-  mountVisitorWidget();
-}
-function updateVisitorCount(): void {
-  const display = document.querySelector<HTMLElement>('#visitor-count');
-  if (!display) return;
-  void api
-    .get('/api/visitor-count', { params: { _refresh: Date.now() } })
-    .then(response => {
-      const count = Number((response.data as VisitorCountResponse).count);
-      if (!Number.isFinite(count)) throw new Error('Visitor count was unexpected.');
-      display.textContent = String(Math.max(0, Math.floor(count)));
-      display.dataset.status = 'live';
-      display.title = count + ' non-bot visits in the last 5 minutes';
-    })
-    .catch(() => {
-      display.textContent = '—';
-      display.dataset.status = 'error';
-      display.title = 'Visitor count unavailable';
-    });
-}
-function mountVisitorWidget(): void {
-  const slot = document.querySelector<HTMLDivElement>('#visitor-widget');
-  if (!slot || slot.querySelector('script')) return;
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = VISITOR_WIDGET_URL;
-  script.addEventListener(
-    'load',
-    () => slot.querySelector('.visitor-loading')?.remove(),
-    { once: true }
-  );
-  script.addEventListener(
-    'error',
-    () => {
-      slot.innerHTML = '<span class="visitor-loading">Live traffic feed is temporarily unavailable.</span>';
-    },
-    { once: true }
-  );
-  slot.append(script);
-  updateVisitorCount();
-  window.setInterval(updateVisitorCount, 30_000);
 }
 let toastTimer = 0;
 function toast(message: string): void {
