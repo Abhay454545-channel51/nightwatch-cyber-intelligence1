@@ -2,9 +2,10 @@ name: Deploy Nightwatch Cyber Intelligence
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'
 
 permissions:
   contents: read
@@ -18,39 +19,50 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout source
         uses: actions/checkout@v7
-
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
-
+      - name: Prepare last-known-good snapshots
+        run: |
+          mkdir -p public/data
+          if [ ! -s public/data/cisa-kev.json ]; then cp data/current-cisa-catalog.json public/data/cisa-kev.json; fi
+          if [ ! -s public/data/radar-stats.json ]; then printf '%s\n' '{"ok":false,"source":"Cloudflare Radar","origin":[],"target":[],"categories":[],"pairs":[]}' > public/data/radar-stats.json; fi
+          if [ ! -s public/data/live-feed.json ]; then printf '%s\n' '{"ok":false,"source":"cloudflare-radar","events":[]}' > public/data/live-feed.json; fi
+      - name: Refresh public data (retain previous snapshot on failure)
+        shell: bash
+        run: |
+          fetch_json() {
+            url="$1"; dest="$2"; tmp="${dest}.tmp"
+            if curl -fsSL --retry 3 --retry-delay 2 --max-time 45 "$url" -o "$tmp" && python3 -m json.tool "$tmp" >/dev/null 2>&1; then
+              mv "$tmp" "$dest"; echo "Updated $dest"
+            else
+              rm -f "$tmp"; echo "Keeping previous snapshot for $dest"
+            fi
+          }
+          fetch_json "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" "public/data/cisa-kev.json"
+          fetch_json "https://cyberattackmap.net/radar-stats.php?v=3" "public/data/radar-stats.json"
+          fetch_json "https://cyberattackmap.net/live-feed" "public/data/live-feed.json"
       - name: Install dependencies
         run: npm ci
-
       - name: Build website
         run: npm run build
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
-
       - name: Upload website
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     runs-on: ubuntu-latest
     needs: build
-
     steps:
       - name: Deploy website
         id: deployment

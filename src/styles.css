@@ -1257,3 +1257,16 @@ tbody tr:hover {
   }
 }
 
+
+/* Source-connected Cloudflare Radar snapshot panel */
+.map-data-panel{margin-top:14px;padding:14px;border:1px solid #29383c;border-radius:8px;background:#0b1216}
+.map-data-heading,.map-feed-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:10px;color:#dce8e8;font-size:12px}
+.map-data-heading span{font-size:10px;letter-spacing:.08em;color:#8fc9a8}
+.map-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.map-data-card{min-width:0;padding:10px;border:1px solid #26363b;border-radius:6px;background:#101a1f}
+.map-data-card small{display:block;margin-bottom:6px;color:#8da3a8;font-size:9px;letter-spacing:.08em}
+.map-data-card strong{display:block;color:#e5eeee;font-size:12px;overflow-wrap:anywhere}
+.map-feed-heading{margin-top:14px}.map-feed-row{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;padding:8px 0;border-top:1px solid #26363b;font-size:11px}
+.map-feed-row strong{color:#dce8e8}.map-feed-row span,.map-feed-row small,.map-data-muted{color:#9aafb3}
+.map-feed-row small{text-align:right}.map-data-note{margin:10px 0 0;color:#8da3a8;font-size:10px;line-height:1.5}
+@media(max-width:600px){.map-feed-row{grid-template-columns:1fr;gap:3px}.map-feed-row small{text-align:left}}

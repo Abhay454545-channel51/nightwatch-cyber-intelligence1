@@ -1,31 +1,5 @@
 import './styles.css';
 
-const API_BASE = 'https://api-v2.appdeploy.ai/app/nightwatch-cyber-intelligence-0119q6';
-
-const api = {
-  async get(
-    path: string,
-    config?: { params?: Record<string, string | number | boolean> },
-  ): Promise<{ data: unknown }> {
-    const url = new URL(`${API_BASE}${path}`);
-
-    for (const [key, value] of Object.entries(config?.params ?? {})) {
-      url.searchParams.set(key, String(value));
-    }
-
-    const response = await fetch(url.toString(), {
-      method: 'GET',
-      headers: { Accept: 'application/json' },
-    });
-
-    if (!response.ok) {
-      throw new Error(`API request failed: ${response.status}`);
-    }
-
-    return { data: await response.json() as unknown };
-  },
-};
-
 
 type Entry = {
   cveID: string;
@@ -41,6 +15,9 @@ type Catalog = {
   dateReleased?: string;
   vulnerabilities?: Entry[];
 };
+type ShareItem = { code?: string; name?: string; share?: number };
+type RadarStats = { ok?: boolean; source?: string; origin?: ShareItem[]; target?: ShareItem[]; categories?: ShareItem[]; pairs?: Array<{from?: string; to?: string; origin?: string; target?: string; name?: string; share?: number}> };
+type FeedEvent = { id?: string; from?: {name?: string; country?: string}; to?: {name?: string; country?: string}; type?: string; feedAt?: string; sourceLabel?: string };
 type Country = {
   code: string;
   name: string;
@@ -50,7 +27,6 @@ type Country = {
 };
 type DemoEvent = { signal: string; zone: string };
 
-const FEED = '/api/kev';
 const demoEvents: DemoEvent[] = [
   { signal: 'Network scan pattern', zone: 'Sample zone A' },
   { signal: 'Credential spray pattern', zone: 'Sample zone B' },
@@ -141,6 +117,10 @@ const state = {
   demoTick: 0,
   error: false,
   loading: false,
+  radar: null as RadarStats | null,
+  feedEvents: [] as FeedEvent[],
+  mapChecked: null as Date | null,
+  mapError: false,
   watch: readWatch(),
 };
 
@@ -190,11 +170,35 @@ function checkAge(): string {
 function sourceReleaseDate(): string {
   if (!state.sourceReleasedAt) return '—';
   return new Intl.DateTimeFormat('en', {
-    month: 'short',
-    day: '2-digit',
-    year: 'numeric',
-    timeZone: 'UTC',
+    month: 'short', day: '2-digit', year: 'numeric', timeZone: 'UTC',
   }).format(state.sourceReleasedAt);
+}
+function mapShare(items: ShareItem[] | undefined): string {
+  const item = items?.[0];
+  return item && typeof item.share === 'number'
+    ? `${esc(item.name || item.code || 'Unknown')} · ${item.share.toFixed(2)}%`
+    : '—';
+}
+function mapDataMarkup(): string {
+  const radar = state.radar;
+  const events = state.feedEvents.slice(0, 5);
+  const rows = events.length ? events.map(event =>
+    '<div class="map-feed-row"><strong>' + esc(event.type || 'Provider signal') + '</strong><span>' +
+    esc((event.from?.name || event.from?.country || 'Unknown') + ' → ' + (event.to?.name || event.to?.country || 'Unknown')) +
+    '</span><small>' + esc(event.feedAt ? new Date(event.feedAt).toLocaleString() : 'Timestamp unavailable') + '</small></div>'
+  ).join('') : '<p class="map-data-muted">No feed samples are currently available.</p>';
+  const route = radar?.pairs?.[0];
+  return '<div class="map-data-panel"><div class="map-data-heading"><strong>Cloudflare Radar · 24-hour aggregate shares</strong><span>' +
+    (state.mapError ? 'LAST AVAILABLE SNAPSHOT' : state.mapChecked ? 'DATA LOADED' : 'WAITING FOR DATA') +
+    '</span></div><div class="map-data-grid">' +
+    '<div class="map-data-card"><small>TOP ORIGIN SHARE</small><strong>' + mapShare(radar?.origin) + '</strong></div>' +
+    '<div class="map-data-card"><small>TOP DESTINATION SHARE</small><strong>' + mapShare(radar?.target) + '</strong></div>' +
+    '<div class="map-data-card"><small>TOP CATEGORY SHARE</small><strong>' + mapShare(radar?.categories) + '</strong></div>' +
+    '<div class="map-data-card"><small>TOP ROUTE SHARE</small><strong>' +
+    (route && typeof route.share === 'number' ? esc((route.from || route.origin || '?') + ' → ' + (route.to || route.target || '?')) + ' · ' + route.share.toFixed(2) + '%' : '—') +
+    '</strong></div></div><div class="map-feed-heading">Recent provider feed samples</div>' + rows +
+    '<p class="map-data-note">Percentages are provider aggregate distributions, not attack counts. Feed rows are provider samples, not a complete global incident log. ' +
+    (state.mapChecked ? 'Snapshot checked: ' + esc(state.mapChecked.toLocaleString()) : '') + '</p></div>';
 }
 function demoRows(): string {
   return Array.from({ length: 5 }, (_, index) => {
@@ -407,7 +411,7 @@ function render(): void {
   root.innerHTML =
     '<div class="shell"><aside class="sidebar" aria-label="Main navigation">' +
     '<div class="brand"><div class="brand-mark" aria-hidden="true">◈</div><div class="brand-copy"><div class="brand-name">NIGHTWATCH</div><div class="brand-sub">CYBER INTELLIGENCE</div></div></div><div class="nav-label">MONITOR</div>' +
-    '<nav class="nav"><a class="active" href="#overview"><span class="nav-icon">⌂</span><span>Overview</span></a><a href="#demo-telemetry"><span class="nav-icon">◌</span><span>Demo stream</span></a><a href="#activity"><span class="nav-icon">◌</span><span>Global signals</span></a><a href="#visitors"><span class="nav-icon">◉</span><span>Live visitors</span></a><a href="#vulnerabilities"><span class="nav-icon">⌁</span><span>Exploited CVEs</span></a><a href="#countries"><span class="nav-icon">◎</span><span>Country sources</span></a><a href="#sources"><span class="nav-icon">↗</span><span>Data sources</span></a></nav>' +
+    '<nav class="nav"><a class="active" href="#overview"><span class="nav-icon">⌂</span><span>Overview</span></a><a href="#demo-telemetry"><span class="nav-icon">◌</span><span>Demo stream</span></a><a href="#activity"><span class="nav-icon">◌</span><span>Global signals</span></a><a href="#vulnerabilities"><span class="nav-icon">⌁</span><span>Exploited CVEs</span></a><a href="#countries"><span class="nav-icon">◎</span><span>Country sources</span></a><a href="#sources"><span class="nav-icon">↗</span><span>Data sources</span></a></nav>' +
     '<div class="sidebar-bottom"><div class="local-note"><b>Local watchlist</b><br>Your pinned countries stay in this browser.</div><div class="side-version">PUBLIC INTEL · V1.0</div></div></aside>' +
     '<div class="main"><div class="topbar"><div class="breadcrumb"><span>THREAT DESK</span><span>/</span><strong>GLOBAL OVERVIEW</strong></div><div class="top-controls"><span class="utc-clock" id="utc-clock"></span><span class="status-pill ' +
     (state.error ? 'offline' : '') +
@@ -451,6 +455,7 @@ function render(): void {
 '<h3 class="map-title">What kinds of threats are shown?</h3>' +
 '<p class="map-copy">Common categories described by the map provider:</p>' +
 '<div class="attack-map-frame"><iframe src="https://cyberattackmap.net/embed.php?autoplay=1" title="Global cyber threat map powered by CyberAttackMap.net" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen"></iframe></div>' +
+    mapDataMarkup() +
 '<p class="map-attribution">Map powered by <a href="https://cyberattackmap.net/" target="_blank" rel="noreferrer">CyberAttackMap.net</a> · aggregated provider telemetry.</p>' +
 '<div class="attack-types" aria-label="Common attack categories shown by the provider">' +
 '<article class="attack-type"><span>01</span><div><strong>DDoS patterns</strong><p>Traffic floods that can overwhelm online services.</p></div></article>' +
@@ -620,39 +625,45 @@ function updateClock(): void {
 }
 async function loadFeed(showToast = false): Promise<void> {
   if (state.loading) return;
-  state.loading = true;
-  render();
+  state.loading = true; render();
   try {
-    const response = await api.get(FEED, { params: { _refresh: Date.now() } });
-    const catalog = response.data as Catalog;
-    if (!Array.isArray(catalog.vulnerabilities))
-      throw new Error('Unexpected catalog format');
+    const url = `${import.meta.env.BASE_URL}data/cisa-kev.json?v=${Date.now()}`;
+    const response = await fetch(url, { headers: { Accept: 'application/json' } });
+    if (!response.ok) throw new Error(`CISA snapshot HTTP ${response.status}`);
+    const catalog = await response.json() as Catalog;
+    if (!Array.isArray(catalog.vulnerabilities)) throw new Error('Unexpected CISA catalog format');
     state.items = catalog.vulnerabilities;
-    const releasedAt = catalog.dateReleased
-      ? new Date(catalog.dateReleased)
-      : null;
-    state.sourceReleasedAt =
-      releasedAt && !Number.isNaN(releasedAt.getTime()) ? releasedAt : null;
-    state.error = false;
-    state.checked = new Date();
-    if (showToast) toast('CISA catalog refreshed.');
-  } catch (error) {
-    state.error = true;
-    state.checked = new Date();
-    if (showToast)
-      toast(
-        error instanceof Error && error.name === 'AbortError'
-          ? 'CISA feed timed out. Try again shortly.'
-          : 'CISA feed is unavailable right now.'
-      );
-  } finally {
-    state.loading = false;
-    render();
-  }
+    const releasedAt = catalog.dateReleased ? new Date(catalog.dateReleased) : null;
+    state.sourceReleasedAt = releasedAt && !Number.isNaN(releasedAt.getTime()) ? releasedAt : null;
+    state.error = false; state.checked = new Date();
+    if (showToast) toast('CISA snapshot loaded.');
+  } catch {
+    state.error = true; state.checked = new Date();
+    if (showToast) toast('CISA snapshot unavailable; data may be stale.');
+  } finally { state.loading = false; render(); }
 }
+async function loadMapData(): Promise<void> {
+  const base = `${import.meta.env.BASE_URL}data/`;
+  try {
+    const [statsResponse, feedResponse] = await Promise.all([
+      fetch(`${base}radar-stats.json?v=${Date.now()}`, {headers:{Accept:'application/json'}}),
+      fetch(`${base}live-feed.json?v=${Date.now()}`, {headers:{Accept:'application/json'}}),
+    ]);
+    if (!statsResponse.ok || !feedResponse.ok) throw new Error('Map snapshot unavailable');
+    const radar = await statsResponse.json() as RadarStats;
+    const feed = await feedResponse.json() as {events?: FeedEvent[]};
+    if (!radar.ok || !Array.isArray(radar.origin) || !Array.isArray(radar.target)) throw new Error('Unexpected Radar stats format');
+    state.radar = radar; state.feedEvents = Array.isArray(feed.events) ? feed.events : [];
+    state.mapError = false; state.mapChecked = new Date();
+  } catch { state.mapError = true; }
+  render();
+}
+
 render();
 void loadFeed();
-window.setInterval(() => void loadFeed(), 60 * 1000);
+void loadMapData();
+window.setInterval(() => void loadFeed(), 15 * 60 * 1000);
+window.setInterval(() => void loadMapData(), 15 * 60 * 1000);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') void loadFeed();
 });
