@@ -95,11 +95,82 @@
       <a href="https://feed-pulse.com/" target="_blank" rel="noopener">
         Free traffic feed by FeedPulse
       </a>
-    </noscript> 
-    <!-- FeedPulse Live Visitors Counter -->
-<script async src="https://feed-pulse.com/api/embed/online-visitors.js?site_id=43ebb521-670d-4dea-807c-1f4ae1e50252&theme=obsidian&sz=card"></script>
-<noscript>
-<a href="https://feed-pulse.com/online-now-widget" target="_blank" rel="noopener">Real-time visitors by FeedPulse</a>
-</noscript>
-  </body>
+    </noscript>
+
+  
+<!-- NIGHTWATCH-FEEDPULSE-STRIP-START -->
+<style>
+#nightwatch-visitor-strip {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  max-width:1100px;
+  margin:16px auto;
+  padding:10px 14px;
+  border:1px solid rgba(59,130,246,.35);
+  border-radius:12px;
+  background:linear-gradient(110deg,#071426,#102b50,#071426);
+  color:#dbeafe;
+  font:12px system-ui,sans-serif;
+  box-shadow:0 0 18px rgba(37,99,235,.12);
+}
+.nw-visitor-item {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-width:0;
+}
+.nw-visitor-label {
+  color:#93c5fd;
+  font-weight:700;
+  white-space:nowrap;
+  letter-spacing:.4px;
+}
+@media(max-width:600px) {
+  #nightwatch-visitor-strip {
+    justify-content:flex-start;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    margin:12px 8px;
+    padding:9px;
+  }
+}
+
+#nightwatch-visitor-strip {
+  gap:10px;
+  padding:7px 10px;
+  margin:10px auto;
+  font-size:11px;
+}
+#nightwatch-visitor-strip .nw-visitor-label {
+  font-size:10px;
+}
+#nightwatch-visitor-strip iframe {
+  max-width:150px !important;
+  height:34px !important;
+}
+</style>
+
+<div id="nightwatch-visitor-strip">
+  <div class="nw-visitor-item">
+    <span class="nw-visitor-label">TOTAL VISITS</span>
+    <script async src="https://feed-pulse.com/api/embed/hit-counter.js?site_id=43ebb521-670d-4dea-807c-1f4ae1e50252&amp;theme=obsidian&amp;style=led&amp;base=0&amp;reset_at=0&amp;reset_to=0&amp;digits=7"></script>
+  </div>
+
+  <div class="nw-visitor-item">
+    <span class="nw-visitor-label">COUNTRIES</span>
+    <script async src="https://feed-pulse.com/api/embed/flag-counter.js?site_id=43ebb521-670d-4dea-807c-1f4ae1e50252&amp;rows=1&amp;cols=4&amp;cod=1&amp;w=180&amp;bc=0b1220&amp;hb=2563eb"></script>
+  </div>
+
+  <div class="nw-visitor-item">
+    <span class="nw-visitor-label">LIVE NOW</span>
+    <script async src="https://feed-pulse.com/api/embed/online-visitors.js?site_id=43ebb521-670d-4dea-807c-1f4ae1e50252&amp;theme=obsidian&amp;sz=card"></script>
+  </div>
+</div>
+<!-- NIGHTWATCH-FEEDPULSE-STRIP-END -->
+
+</body>
 </html>
