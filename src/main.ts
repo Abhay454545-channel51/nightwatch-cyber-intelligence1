@@ -107,6 +107,7 @@ const countries: Country[] = [
     url: 'https://www.cert.br/',
   },
 ];
+
 const root = document.querySelector<HTMLDivElement>('#app');
 if (!root) throw new Error('App root missing.');
 const state = {
@@ -277,7 +278,7 @@ function chart(): string {
   const area = '26,111 ' + points + ' 574,111';
   return (
     '<svg id="kev-chart" viewBox="0 0 600 144" role="img" aria-label="CISA KEV additions over 21 days">' +
-    '<defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c9f36a" stop-opacity=".2"/><stop offset="1" stop-color="#c9f36a" stop-opacity="0"/></linearGradient></defs>' +
+    '<defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00bfff" stop-opacity=".2"/><stop offset="1" stop-color="#00bfff" stop-opacity="0"/></linearGradient></defs>' +
     '<line class="chart-grid" x1="26" y1="15" x2="574" y2="15"/><line class="chart-grid" x1="26" y1="63" x2="574" y2="63"/><line class="chart-grid" x1="26" y1="111" x2="574" y2="111"/>' +
     '<polygon class="chart-area" points="' +
     area +
@@ -418,7 +419,8 @@ function render(): void {
     '" id="source-pill"><i class="status-dot"></i><span>' +
     status +
     '</span></span></div></div>' +
-    '<main id="overview"><section class="hero"><div><div class="eyebrow">Public threat intelligence · CISA feed checked every minute</div><h1>See the threat.<br><span>Know the source.</span></h1><p class="hero-copy">A source-aware view of vulnerabilities confirmed as exploited, cyber advisories by country, and live telemetry from independent threat-map providers.</p></div>' +
+    '<main id="overview"><section class="hero"><div><div class="eyebrow">Public threat intelligence · CISA feed checked every minute</div><h1>Cyber Intelligence Radar</h1><p class="hero-copy">A source-aware view of vulnerabilities confirmed as exploited, cyber advisories by country, and live telemetry from independent threat-map providers.</p></div>' +
+    '<div class="hero-visual" aria-hidden="true"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-globe"><svg viewBox="0 0 220 220" role="presentation"><defs><radialGradient id="nw-globe-fill"><stop offset="0%" stop-color="#123b65"/><stop offset="72%" stop-color="#071a30"/><stop offset="100%" stop-color="#061426"/></radialGradient></defs><circle cx="110" cy="110" r="82" fill="url(#nw-globe-fill)" stroke="#168bff" stroke-opacity=".55"/><ellipse cx="110" cy="110" rx="36" ry="82" fill="none" stroke="#168bff" stroke-opacity=".42"/><ellipse cx="110" cy="110" rx="65" ry="82" fill="none" stroke="#168bff" stroke-opacity=".22"/><path d="M31 110h158M42 76h136M42 144h136" fill="none" stroke="#168bff" stroke-opacity=".32"/><path d="M52 65L110 110 169 73M55 154l55-44 59 47M110 28v164" fill="none" stroke="#00bfff" stroke-opacity=".72" stroke-width="1.2"/><g fill="#00bfff"><circle cx="52" cy="65" r="3.5"/><circle cx="169" cy="73" r="3"/><circle cx="55" cy="154" r="3"/><circle cx="169" cy="157" r="4"/><circle cx="110" cy="110" r="4"/></g></svg></div><span class="hero-signal signal-a"></span><span class="hero-signal signal-b"></span><span class="hero-signal signal-c"></span><div class="hero-visual-label"><i></i> NETWORK SIGNALS · VISUALIZATION</div></div>' +
     '<div class="hero-actions"><button class="button primary" id="refresh-button" ' +
     (state.loading ? 'disabled' : '') +
     '>↻ ' +
