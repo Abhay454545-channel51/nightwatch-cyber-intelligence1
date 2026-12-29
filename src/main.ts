@@ -226,6 +226,74 @@ function demoCounters(): { events: number; regions: number; intensity: number } 
     intensity: 32 + (state.demoTick * 11) % 63,
   };
 }
+
+function radarWidgetMarkup(): string {
+  const radar = state.radar;
+  const events = state.feedEvents.slice(0, 4);
+  const share = (n?: number) =>
+    typeof n === 'number' ? n.toFixed(1) + '%' : '—';
+  const rows = events.length
+    ? events.map(e => `<p>● ${esc(e.from?.name || 'Unknown')} → ${esc(e.to?.name || 'Unknown')} <span>${esc(e.type || 'Radar traffic')}</span></p>`).join('')
+    : '<p>No provider records available.</p>';
+  const checked = state.mapChecked
+    ? state.mapChecked.toLocaleString()
+    : 'Not checked yet';
+  const status = state.mapError
+    ? '● LAST SNAPSHOT / REFRESH FAILED'
+    : radar?.ok ? '● PROVIDER DATA LOADED' : '● DATA UNAVAILABLE';
+
+  return `<section class="nw-global-threat-radar" id="global-threat-radar">
+    <div class="nw-radar-heading">
+      <div><div class="eyebrow">GLOBAL THREAT MONITOR</div>
+      <h2>Worldwide Threat Radar</h2>
+      <p>Cloudflare Radar aggregates · CISA vulnerability intelligence</p></div>
+      <span class="nw-demo-status">${status}</span>
+    </div>
+    <div class="nw-radar-layout">
+      <div class="nw-radar-stage">
+        <div class="nw-radar-grid"></div><div class="nw-radar-sweep"></div>
+        <svg class="nw-radar-map" viewBox="0 0 600 300" aria-label="Stylized world map">
+          <g>
+            <path d="M55 75 L82 48 122 43 177 57 195 79 158 105 145 129 119 132 83 146 75 119Z"/>
+            <path d="M160 159 L207 171 215 202 188 270 171 250 164 220Z"/>
+            <path d="M260 69 L315 61 326 80 282 91Z"/>
+            <path d="M285 105 L357 104 369 133 342 199 317 226 295 202 286 169Z"/>
+            <path d="M333 63 L371 42 419 47 487 65 520 91 467 110 449 132 396 142 373 122Z"/>
+            <path d="M447 158 L499 165 510 190 465 196Z"/>
+          </g>
+        </svg>
+        <i class="nw-threat-dot dot-one"></i><i class="nw-threat-dot dot-two"></i>
+        <i class="nw-threat-dot dot-three"></i><i class="nw-threat-dot dot-four"></i>
+        <i class="nw-threat-dot dot-five"></i>
+        <div class="nw-radar-center">NW</div>
+        <small class="nw-radar-caption">AGGREGATED GLOBAL TRAFFIC · ANIMATED</small>
+      </div>
+      <div class="nw-radar-side">
+        <article><small>CISA KNOWN EXPLOITED CVEs</small>
+          <strong>${state.items.length.toLocaleString()}</strong>
+          <p>Catalogue entries loaded</p></article>
+        <article><small>TOP ORIGIN SHARE</small>
+          <strong>${share(radar?.origin?.[0]?.share)}</strong>
+          <p>${esc(radar?.origin?.[0]?.name || 'No data')}</p></article>
+        <article><small>TOP TARGET SHARE</small>
+          <strong>${share(radar?.target?.[0]?.share)}</strong>
+          <p>${esc(radar?.target?.[0]?.name || 'No data')}</p></article>
+        <article><small>TOP MITIGATION CATEGORY</small>
+          <strong>${share(radar?.categories?.[0]?.share)}</strong>
+          <p>${esc(radar?.categories?.[0]?.name || 'No data')}</p></article>
+        <article class="nw-radar-feed">
+          <small>CLOUDFLARE RADAR · COUNTRY-PAIR SAMPLES</small>
+          ${rows}
+          <small>Aggregated 24-hour traffic patterns, not individual live attacks.</small>
+        </article>
+        <article><small>DATA SOURCES</small>
+          <p>Cloudflare Radar · Snapshot checked: ${checked}</p>
+          <p>CISA KEV · Catalogue release: ${state.sourceReleasedAt ? state.sourceReleasedAt.toLocaleString() : 'Not available'}</p>
+        </article>
+      </div>
+    </div>
+  </section>`;
+}
 function updateDemo(): void {
   state.demoTick += 1;
   const rows = document.querySelector<HTMLTableSectionElement>('#demo-rows');
@@ -239,6 +307,13 @@ function updateDemo(): void {
   if (regions) regions.textContent = String(values.regions);
   const intensity = document.querySelector('#demo-intensity');
   if (intensity) intensity.textContent = values.intensity + '%';
+    const re = document.querySelector('#nw-radar-events');
+    if (re) re.textContent = values.events.toLocaleString();
+    const rr = document.querySelector('#nw-radar-regions');
+    if (rr) rr.textContent = String(values.regions);
+    const ri = document.querySelector('#nw-radar-intensity');
+    if (ri) ri.textContent = values.intensity + '%';
+
 }
 function recent(days: number): number {
   const limit = Date.now() - days * 86400000;
@@ -426,6 +501,7 @@ function render(): void {
     '>↻ ' +
     (state.loading ? 'Checking…' : 'Refresh intelligence') +
     '</button><a class="button" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noreferrer">CISA catalog ↗</a><a class="button" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai%2F" target="_blank" rel="noreferrer">Share dashboard ↗</a></div></section>' +
+    radarWidgetMarkup() +
     '<section class="metrics" aria-label="CISA catalog summary"><article class="metric"><div class="metric-head">Known exploited <span class="metric-symbol">◉</span></div><div class="metric-value">' +
     (state.items.length ? state.items.length.toLocaleString() : '—') +
     '</div><div class="metric-foot">CISA catalog entries · <span class="good">' +
