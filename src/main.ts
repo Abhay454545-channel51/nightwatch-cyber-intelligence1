@@ -177,7 +177,7 @@ function sourceReleaseDate(): string {
 function mapShare(items: ShareItem[] | undefined): string {
   const item = items?.[0];
   return item && typeof item.share === 'number'
-    ? `${esc(item.name || item.code || 'Unknown')} · ${item.share.toFixed(2)}%`
+    ? `${esc(item.name || item.code || 'Unknown')} · ${countupValueMarkup(item.share, 2, '%')}`
     : '—';
 }
 function mapDataMarkup(): string {
@@ -196,7 +196,7 @@ function mapDataMarkup(): string {
     '<div class="map-data-card"><small>TOP DESTINATION SHARE</small><strong>' + mapShare(radar?.target) + '</strong></div>' +
     '<div class="map-data-card"><small>TOP CATEGORY SHARE</small><strong>' + mapShare(radar?.categories) + '</strong></div>' +
     '<div class="map-data-card"><small>TOP ROUTE SHARE</small><strong>' +
-    (route && typeof route.share === 'number' ? esc((route.from || route.origin || '?') + ' → ' + (route.to || route.target || '?')) + ' · ' + route.share.toFixed(2) + '%' : '—') +
+    (route && typeof route.share === 'number' ? esc((route.from || route.origin || '?') + ' → ' + (route.to || route.target || '?')) + ' · ' + countupValueMarkup(route.share, 2, '%') : '—') +
     '</strong></div></div><div class="map-feed-heading">Recent provider feed samples</div>' + rows +
     '<p class="map-data-note">Percentages are provider aggregate distributions, not attack counts. Feed rows are provider samples, not a complete global incident log. ' +
     (state.mapChecked ? 'Snapshot checked: ' + esc(state.mapChecked.toLocaleString()) : '') + '</p></div>';
@@ -270,16 +270,16 @@ function radarWidgetMarkup(): string {
       </div>
       <div class="nw-radar-side">
         <article><small>CISA KNOWN EXPLOITED CVEs</small>
-          <strong>${state.items.length.toLocaleString()}</strong>
+          <strong>${countupMarkup(state.items.length)}</strong>
           <p>Catalogue entries loaded</p></article>
         <article><small>TOP ORIGIN SHARE</small>
-          <strong>${share(radar?.origin?.[0]?.share)}</strong>
+          <strong>${countupMarkup(radar?.origin?.[0]?.share, 1, "%")}</strong>
           <p>${esc(radar?.origin?.[0]?.name || 'No data')}</p></article>
         <article><small>TOP TARGET SHARE</small>
-          <strong>${share(radar?.target?.[0]?.share)}</strong>
+          <strong>${countupMarkup(radar?.target?.[0]?.share, 1, "%")}</strong>
           <p>${esc(radar?.target?.[0]?.name || 'No data')}</p></article>
         <article><small>TOP MITIGATION CATEGORY</small>
-          <strong>${share(radar?.categories?.[0]?.share)}</strong>
+          <strong>${countupMarkup(radar?.categories?.[0]?.share, 1, "%")}</strong>
           <p>${esc(radar?.categories?.[0]?.name || 'No data')}</p></article>
         <article class="nw-radar-feed">
           <small>CLOUDFLARE RADAR · COUNTRY-PAIR SAMPLES</small>
@@ -294,6 +294,39 @@ function radarWidgetMarkup(): string {
     </div>
   </section>`;
 }
+function countupValueMarkup(value?: number, decimals = 0, suffix = ''): string {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return '—';
+  return `<span data-countup="${value}" data-decimals="${decimals}" data-suffix="${suffix}">0</span>`;
+}
+
+function countupMarkup(value?: number, decimals = 0, suffix = ''): string {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return '<strong>—</strong>';
+  return `<strong data-countup="${value}" data-decimals="${decimals}" data-suffix="${suffix}">0</strong>`;
+}
+
+function animateRadarNumbers(): void {
+  const nodes = document.querySelectorAll<HTMLElement>('[data-countup]');
+  nodes.forEach(node => {
+    const target = Number(node.dataset.countup);
+    const decimals = Number(node.dataset.decimals || 0);
+    const suffix = node.dataset.suffix || '';
+    if (!Number.isFinite(target)) return;
+    const start = performance.now();
+    const duration = 1700;
+    node.textContent = '0' + suffix;
+    const tick = (now: number) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      node.textContent = (target * eased).toLocaleString(undefined, {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals
+      }) + suffix;
+      if (progress < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
 function updateDemo(): void {
   state.demoTick += 1;
   const rows = document.querySelector<HTMLTableSectionElement>('#demo-rows');
@@ -301,12 +334,12 @@ function updateDemo(): void {
   const pulse = document.querySelector('#demo-pulse');
   if (pulse) pulse.textContent = demoPulseLabel();
   const values = demoCounters();
-  const events = document.querySelector('#demo-event-rate');
-  if (events) events.textContent = values.events.toLocaleString();
-  const regions = document.querySelector('#demo-region-count');
-  if (regions) regions.textContent = String(values.regions);
-  const intensity = document.querySelector('#demo-intensity');
-  if (intensity) intensity.textContent = values.intensity + '%';
+  const events = document.querySelector<HTMLElement>('#demo-event-rate [data-countup]');
+  if (events) events.dataset.countup = String(values.events);
+  const regions = document.querySelector<HTMLElement>('#demo-region-count [data-countup]');
+  if (regions) regions.dataset.countup = String(values.regions);
+  const intensity = document.querySelector<HTMLElement>('#demo-intensity [data-countup]');
+  if (intensity) intensity.dataset.countup = String(values.intensity);
     const re = document.querySelector('#nw-radar-events');
     if (re) re.textContent = values.events.toLocaleString();
     const rr = document.querySelector('#nw-radar-regions');
@@ -503,15 +536,15 @@ function render(): void {
     '</button><a class="button" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noreferrer">CISA catalog ↗</a><a class="button" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai%2F" target="_blank" rel="noreferrer">Share dashboard ↗</a></div></section>' +
     radarWidgetMarkup() +
     '<section class="metrics" aria-label="CISA catalog summary"><article class="metric"><div class="metric-head">Known exploited <span class="metric-symbol">◉</span></div><div class="metric-value">' +
-    (state.items.length ? state.items.length.toLocaleString() : '—') +
+    (state.items.length ? countupValueMarkup(state.items.length) : '—') +
     '</div><div class="metric-foot">CISA catalog entries · <span class="good">' +
     (state.items.length ? 'source loaded' : 'waiting for source') +
     '</span></div></article>' +
     '<article class="metric"><div class="metric-head">Added · 7 days <span class="metric-symbol">↗</span></div><div class="metric-value">' +
-    (state.items.length ? recent(7).toLocaleString() : '—') +
+    (state.items.length ? countupValueMarkup(recent(7)) : '—') +
     '</div><div class="metric-foot">Catalog additions in the last week</div></article>' +
     '<article class="metric"><div class="metric-head">Ransomware linked <span class="metric-symbol">⌘</span></div><div class="metric-value">' +
-    (state.items.length ? ransomware().toLocaleString() : '—') +
+    (state.items.length ? countupValueMarkup(ransomware()) : '—') +
     '</div><div class="metric-foot">Marked known by CISA</div></article>' +
     '<article class="metric"><div class="metric-head">CISA data released <span class="metric-symbol">◷</span></div><div class="metric-value metric-time" id="metric-release">' +    esc(sourceReleaseDate()) +
     '</div><div class="metric-foot">Last check <span id="metric-check">' +
@@ -519,7 +552,7 @@ function render(): void {
     '</span>' +
     (state.error ? ' · latest request failed' : ' · checked every minute') +
     '</div></article></section>' +
-    '<section class="section" id="demo-telemetry"><div class="section-head"><div><div class="section-kicker">DEMO MODE · SYNTHETIC ONLY</div><h2 class="section-title">Simulated activity stream</h2><p class="section-sub">Counters and sample events change every three seconds. All are synthetic, not live incidents or CISA records.</p></div><span class="period-chip">DEMO · SIMULATED</span></div><div class="demo-metrics" aria-label="Simulated counters updated every three seconds"><article class="panel demo-metric"><span class="demo-metric-label">SIMULATED EVENTS / MIN</span><strong class="demo-metric-value" id="demo-event-rate">' + demoCounters().events.toLocaleString() + '</strong><span class="demo-metric-foot">DEMO ONLY</span></article><article class="panel demo-metric"><span class="demo-metric-label">SAMPLE REGIONS</span><strong class="demo-metric-value" id="demo-region-count">' + demoCounters().regions + '</strong><span class="demo-metric-foot">DEMO ONLY</span></article><article class="panel demo-metric"><span class="demo-metric-label">SIGNAL INDEX</span><strong class="demo-metric-value" id="demo-intensity">' + demoCounters().intensity + '%</strong><span class="demo-metric-foot">DEMO ONLY</span></article></div><article class="panel list-panel"><div class="panel-top"><div><div class="panel-title">Sample signal feed</div><div class="panel-meta">Synthetic entries for interface demonstration only</div></div><span class="period-chip" id="demo-pulse">' +
+    '<section class="section" id="demo-telemetry"><div class="section-head"><div><div class="section-kicker">DEMO MODE · SYNTHETIC ONLY</div><h2 class="section-title">Simulated activity stream</h2><p class="section-sub">Counters and sample events change every three seconds. All are synthetic, not live incidents or CISA records.</p></div><span class="period-chip">DEMO · SIMULATED</span></div><div class="demo-metrics" aria-label="Simulated counters updated every three seconds"><article class="panel demo-metric"><span class="demo-metric-label">SIMULATED EVENTS / MIN</span><strong class="demo-metric-value" id="demo-event-rate">' + countupValueMarkup(demoCounters().events) + '</strong><span class="demo-metric-foot">DEMO ONLY</span></article><article class="panel demo-metric"><span class="demo-metric-label">SAMPLE REGIONS</span><strong class="demo-metric-value" id="demo-region-count">' + countupValueMarkup(demoCounters().regions) + '</strong><span class="demo-metric-foot">DEMO ONLY</span></article><article class="panel demo-metric"><span class="demo-metric-label">SIGNAL INDEX</span><strong class="demo-metric-value" id="demo-intensity">' + countupValueMarkup(demoCounters().intensity, 0, '%') + '</strong><span class="demo-metric-foot">DEMO ONLY</span></article></div><article class="panel list-panel"><div class="panel-top"><div><div class="panel-title">Sample signal feed</div><div class="panel-meta">Synthetic entries for interface demonstration only</div></div><span class="period-chip" id="demo-pulse">' +
     esc(demoPulseLabel()) +
     '</span></div><div class="table-scroll"><table><thead><tr><th>Simulated event</th><th>Sample region</th><th>Demo age</th></tr></thead><tbody id="demo-rows">' +
     demoRows() +
@@ -738,6 +771,8 @@ async function loadMapData(): Promise<void> {
 }
 
 render();
+window.setTimeout(animateRadarNumbers, 250);
+window.setInterval(animateRadarNumbers, 2000);
 void loadFeed();
 void loadMapData();
 window.setInterval(() => void loadFeed(), 15 * 60 * 1000);
