@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai/sitemap.xml
+Sitemap: https://nightwatchcyber.online/sitemap.xml
