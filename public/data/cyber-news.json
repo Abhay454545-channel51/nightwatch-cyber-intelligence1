@@ -1,0 +1,1196 @@
+{
+  "generatedAt": "2026-12-31T17:32:38.025558+00:00",
+  "sourceStatus": [
+    {
+      "source": "BleepingComputer",
+      "status": "ok",
+      "items": 15
+    },
+    {
+      "source": "The Hacker News",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "source": "The Record",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "CISA Alerts",
+      "status": "ok",
+      "items": 30
+    },
+    {
+      "source": "CISA Advisories",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "source": "Google News India",
+      "status": "ok",
+      "items": 92
+    }
+  ],
+  "global": [
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T16:14:11+00:00",
+      "country": "Global",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T15:49:47+00:00",
+      "country": "Global",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T15:17:26+00:00",
+      "country": "Global",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T14:45:30+00:00",
+      "country": "Global",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Ita",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source": "The Record",
+      "publishedAt": "2026-12-31T14:37:00+00:00",
+      "country": "Global",
+      "severity": "critical",
+      "verification": "under-investigation"
+    }
+  ],
+  "india": [
+    {
+      "title": "Zoho Data Breach 2026: Hackers Steal Customer Contact & Billing Records | What Legal Liability Does a Company Face Under DPDP Act? - Legal Maestros",
+      "summary": "Zoho Data Breach 2026: Hackers Steal Customer Contact & Billing Records | What Legal Liability Does a Company Face Under DPDP Act? Legal Maestros",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOFBRUGZaMjR4Q3VxcFBQN0dMOGtNeEtaM21EdlcxSS1mZTk2R0pialFMZFZKTEEzOTlnMS1XTW5jYl8tVFBGeV9MNUw2SzBjXzB5Zm1YRHN2UHp4VzVJZGNVNlhMNDNqOEVKVUpPaGltLVNFamdXQUlaeXdVblR6NDJ3UzZZQlNMcDRDZnFPN1BBMXN0R0RSSXF5VFBldEQ2RXFacGhQWElmMVVGVWlHR1I1aV9JZHJrQVE0T25qcmU0dTdiOU1oaUJfOUhsQVNVdzRNbE1EYkRnckRicE1zMXFpQ0taYmREcFQtSkRfbWhQYXZEZ0U0VFdPQ1lBY0c3b3ZBamlmTTRPRlNjVGdGWE5EM1VXbnYwNHZ2LVhn?oc=5",
+      "source": "Legal Maestros",
+      "publishedAt": "2026-12-31T17:10:52+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Why 2026 changed India’s cybersecurity story - ET Edge Insights",
+      "summary": "Why 2026 changed India’s cybersecurity story ET Edge Insights",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDRhaVBrM3h0WEZKTEdqZmxkVlZSNUxWNi1RU1hzaUhvdFYtMTJBU1VIa1FhSzVSaUsxY1I5THVKd3JINXR1cEpnOWhQMFd4Z0ZYMEZrVFJPekQ1RlpWcUJyZWg1RDA4TEhRSkZteTd1NUtDSUdWQU1DYW9oUUFEVi1WTmdGWU56WVB6WE9lWThaeWcyNzJNR210ZTdfQzQ?oc=5",
+      "source": "ET Edge Insights",
+      "publishedAt": "2026-12-31T12:00:41+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of - The Times of India",
+      "summary": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-31T06:34:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Subex SUBEXLTD Cybersecurity Incident Disclosed to Exchanges - Kalkine India",
+      "summary": "Subex SUBEXLTD Cybersecurity Incident Disclosed to Exchanges Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVRPYmg3M3pqMnJsQWx6RUtYNEZvVTFxR1lOX0Jzd3JjcDdrdVFZc2dIbU1YRlpSSkxTRFNHeE81RzhjcUhXakxQZ1p6UjhtYkNtRmRkc1YwUENpWVVIQU5sMDZBSDRramJOVDlrSWM2THE0cmZxc0JOSXpQZm5UWTJCQnBpQWpVQ1N4Q05FS1pWbHNlb0ZmNVkzMkpXRUV4TVE2NjBJRkV6ZVVwSFZtOFl3Z01WMmY1QUE?oc=5",
+      "source": "Kalkine India",
+      "publishedAt": "2026-12-31T05:34:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "rajneesh kumar highlights growing cybersecurity threats in indian banking and the need for stronger security measures - India Today - India Today",
+      "summary": "rajneesh kumar highlights growing cybersecurity threats in indian banking and the need for stronger security measures - India Today India Today",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSU80eWFOakxhS1pMTmttQ3Q5MDNuMFh6QndMRkxVTDBvXzlOS3oydE9mM2dYUkdhWWJmRl8wcFpwSWtHZTNSQjhPM3o5SExTdmZaYThSQlNyNVdiQ3RUV1V4NEx4RVpBdEp6RUhXWnlLWmNqUXV6bnc5dlRTMmhINi16SkRoejZfMDhvZFdoZmNteXU1QzZkQVZiaDNQQjF4TXJ2UjMyZjUxR0kwSEhaYmVCZW5nTk5MbUlpMnN1YnZ0aVB0YnBmUnFJVTIyWmRjc08wadIB2gFBVV95cUxQNmVKRkVLbWlCMXBXNlpmX2dXaTVQLVFUa3hGci10YnBETW1qZlZKeVlmcmF5b0xETkoweWxCNVYzYV9NRl9CTzNUcU9JLVg4R3dpUGU0OEJIRThEdlZPdXZkWkxZWmJQbmozWW0tWVpBcU9nOXpwd0VoYk96Wm5YM0Zfa0tNY2hXY0diTUJodVZtLXpOZVNxc2JNcllYdUQ2SGV1MVFPZzRfVlFTWnJjOVExcUlRU3VLeEF1LUdzLW50bks1VFdRQzFTMDBsdFpqYjJJdG1uN0NiQQ?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-30T19:11:26+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "cybersecurity expert warns of rising ai cyberattacks targeting indian banks in december - India Today - India Today",
+      "summary": "cybersecurity expert warns of rising ai cyberattacks targeting indian banks in december - India Today India Today",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZEhVemlZVzZ1aHc2UGU4SGdibTFNZVYtUmtuWmtvZXFoUWVMM3RDb3k4MWxzUF9DRmdHTFBJNFBQZHF3TkRQOHFPZ29yUkIzejZYRVZLZElIRS1uVms0b3ZyYW1iQW0wOWF6TG9OMldlckV0NE5selp3a2FyYlF5QVc1V2lvejJuOWFsYWJLNk85ZENrclY0NlF2Z21FdVpSeWdYZ0dvWGQ4X2V0LUhoempPSXFxRlBIRlRsemMzZW9tdU1tODlB0gHMAUFVX3lxTE1pb0hzR0IxNy1lM3dLc2JLUkU5bk5BN0lDRkYxVTgzNjdUNFdEYXd2TlZ3TVdPemtrYUJObEhrb0N4ck5VODNmR0VfeVBRUkttUDF3czdFbkRyRzV1Xy03RlJSU0VwOTBtTlRndC01b0NCMlVfcDF6Rkw0bS16RmRFSGRTejh0OXdZREdlMW5wcW16bW9qektFT3JfZmkyZnhycHZUb055RHBZWVBaX3o1MEZRYnNKNzIybUxteW95V2tXZW1ING1BT1JONQ?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-30T19:09:20+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "₹419 Crore Lost as India's Banking Cyber Incidents Double - The Cyber Express",
+      "summary": "₹419 Crore Lost as India's Banking Cyber Incidents Double The Cyber Express",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40TzUxbk41Tnpidlh5ckNQM0dSelE5TlhFa29qWW5Jd210dkxUa0dmQXlHc2ZmelQ1RlpJZkl5Y3FHRndBYXFybGVSalhxUmpMM0ZaMXlCRC1yclFDV2JuZkVSODJMYlpTelJHTEhZUDFfZDhnRGJqSm4wLUrSAXxBVV95cUxONE81MW5ONU56YnZYeXJDUDNHUnpROU5YRWtvalluSXdtdHZMVGtHZkF5R3NmZnpUNUZaSWZJeWNxR0Z3QWFxcmxlUmpYcVJqTDNGWjF5QkQtcnJRQ1dibmZFUjgyTGJaU3pSR0xIWVAxX2Q4Z0RiakpuMC1K?oc=5",
+      "source": "The Cyber Express",
+      "publishedAt": "2026-12-30T13:39:15+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "From SBI To Axis Bank: A Roundup Of Cybersecurity Incidents That Hit 14 Indian Banks In Last Three Months - Free Press Journal",
+      "summary": "From SBI To Axis Bank: A Roundup Of Cybersecurity Incidents That Hit 14 Indian Banks In Last Three Months Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUdnTG5wVTFDTUN3Y3RxZjBVdjVabkY2dkRTVEdRMXRkQnZXWG9OQ2pCMWt0b3BfWUtyQ09SaWVRQldyX0ZuenJEUEVwc1RUaHIyeWVrT0gyZ0JZanRHbV9GYldONllSZndYTkNkTWxZUkFNb1ZyYS1XTjhmUEwxU05aQnVjU0FWck9IcGJscW13UUh3R1VtUmZ6R2FqOTF5Ti10ckpicU1ZZExlUF9uV2RPVVVLRnZjaUszZHZST0JPdE5XdzBQby1QQm5NSEItUXlEek1PUTbSAd4BQVVfeXFMT1ZqcVozNG13V1YtcG5tcnNsTExSRG9ZWTNITzE2SHN3S2VzdkFQaHdnWFozckx6VDNNVWd5SzFGWk1XQTVDSjY4OFEwSkFuRl9pSDc4VlpMN21ZQjgyR3h1Q2FtMzVCeVl6M1llVkJNb3JHU1p6anNvWlQyTEZpVXRCSHZKOHZvMTZ4UFNZR21PNXFYYW1IeUpCaFFkcXljZTFkdG1xcC12dXFud1RrZkdlWE44V3BBTGkwa0Jucy1TQ0UtMmkxZnlQa3d5RUZrb1FwcEVNRHNQMWVpamZB?oc=5",
+      "source": "Free Press Journal",
+      "publishedAt": "2026-12-30T12:08:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India's changing cyber threat landscape: AI-assisted attacks, banking fraud and digital security risks - Udayavani",
+      "summary": "India's changing cyber threat landscape: AI-assisted attacks, banking fraud and digital security risks Udayavani",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSEp3eUxyTEk2X3NDVm02R0lVcVNndXh4aHpJNkM4MkFncDlvQWxJMTBXTXhiNFpRS0JyNTdkSVN6bkJHNjk4Q2lhWlNDV1IzUnB6ZVZhWEF4eGFnWkJRMVQwcURMamR6dE5VSFJyXzdyTXFmZFRkRlpoVHVoODhMV2xGcUJzTGFzZkpsVnJ6ZDVFd2RfMHdaazM0eERtSkxqZmJrSHJUT2Z4SF9kVV8xenFzWjNNNTAzYkgtRnRKcVlld1kxMTFUWXQtMDhZNGVJQ3dyWDVfMlpBZ0QtT1hqaWdkTnQ0SFNRblN2djBabC1hZGVp?oc=5",
+      "source": "Udayavani",
+      "publishedAt": "2026-12-30T11:20:05+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cybersecurity: Indian banks step up scrutiny of their technology vendors - Asia Insurance Post",
+      "summary": "Cybersecurity: Indian banks step up scrutiny of their technology vendors Asia Insurance Post",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0teFkzenlya2NscUJGS1FLWWJrYlZoMXhmTnpJLVRpbkRZQjg1Xy0tbjh1UjZYb2VhWDIxUGlhMGNwUWstMk42a3l4UFBSN1JRYkFQZFlyRQ?oc=5",
+      "source": "Asia Insurance Post",
+      "publishedAt": "2026-12-30T09:44:52+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India's CERT-In Issues High-Risk Security Alert for Apple Devices - India News Network",
+      "summary": "India's CERT-In Issues High-Risk Security Alert for Apple Devices India News Network",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ19ETTRHNlFVUXVsSHVlVHBiMVNCNXI5TFlGbHVGajVsOUJVOTE5bDhFZXJyMjYyNHpnWjNTTXpfR0FxSnVBaDduWnRMLUt2Q3lzNDIyWnVnTDQxWE9xSFJYZkZHOXlFTFo3cU1sTHppZzdXU1RmMU00WExLOVBTbmpyVjRuNnplX21CWUFjdDh6QmRzNEJUUWNQbjNQSGx0eHU4?oc=5",
+      "source": "India News Network",
+      "publishedAt": "2026-12-30T06:47:45+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "After Apple And Microsoft, Govt Now Issues Critical Security Warning For Adobe Users In India - Times Now",
+      "summary": "After Apple And Microsoft, Govt Now Issues Critical Security Warning For Adobe Users In India Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTldlNnoyOUtTbmNrSE9PcGhnRVlFbGdmYktadkI0VVFzQkNtRUpJWjRjMzN5U2NwekstSEtEZGY5RHJMLTVjLTgyM24ycUgyUlkxM3VVeXZnSm9RZ0VKdDlBUllzYmtwMF95d2RsZHJ6MFMyb2dwU2F4TVRiY3NqTjRVM2ctbkhmT3Q4NEJya2QwRGdnS3RpbnRVbnpNVjRFQkF5WWpQYllPc0ZCMHhsYTR1UkVyX1JfVjdyaWNmekxoVFFRaDA4YmhpcndQanlTeW00WnNRNXlUZDM3OHZQTzRfbk9ULUFkaGJsVVEzc9IB9AFBVV95cUxNemdtR09HOVptVUhOeHFITW9iZWtFbUFyWUtXemotVHk1bG9HQ2lyWU5mcjFLaXFSOFJza19nWDNIV0dUOGhVTkY2dzNFckpjM3BDWlVyZG9nWFpweWdzMDd3WHduNmFWa1BmSlFsSGh3WElrQ3V5eWJySEZCakt5ZEdpR2dpMXdQOVA5cnJQYTJKNTdsdy0zdndmSTNTdUR0aFI1VHpDY2U0dUsxZlNSZW01M3lfNmlkeGRxa2lOTnFnMTVzQWFGbERGS3RBNlR1d29BN3FSODMwVkc4Y3JORXF3ZG1xQUF0Yzh4cGVQWUJ6NEg3?oc=5",
+      "source": "Times Now",
+      "publishedAt": "2026-12-30T04:20:33+00:00",
+      "country": "India",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Explained: Why cyberattacks on Indian banks risen in December 2026 - bfsi.economictimes.indiatimes.com",
+      "summary": "Explained: Why cyberattacks on Indian banks risen in December 2026 bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2JaTjlpUElFMGFGNXZtZVZvbmdyYy1fWUl0V0I3cEdMMkFRdU9Cc2xyakpGaTYtWmN2TG44b3RCOXExajlsTnBLUlNxdXVZX2tXYVdWYVI4b0xhZ1lEN1RxQzhNbzZ4VU9RUFQ1a0hWMFBmZDN0YXlaVEtsS2ZHR0k1eDB3UmJkWXc0N09oM0o3aDRLSUFJOVYxNkZxd2JzcGE3bjF4c3FVTjg2MFdTWDNkd2NSM2h5NTlCSWUtSFBJNzI20gHKAUFVX3lxTE5zZjY5LTlWMGRwcGhBQmpIdUhWeDB1UWtFUi0yblFySGJacVE2T191RG5TUk5KWXRyX19QY2tfQ3FrUnN4b2NiUmFlUXltODBUWkRMREhtWVE1ZlZ2cUNYcGJXRlo1RHU4WmNkUXhvZnI0TGlDUk9rWkxOMENfWEUwUTdIYS1EZTFMU0UtQ0UxTHktZ1ZMYlhleDBkMTZxTVpNbl9DT09USGl6X1NhSllRMmFsdjVERW1ybTl6eGVuT2g2TF9NWlZlV1E?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-30T02:28:11+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI data leak hit 4,280 customers - The Hans India",
+      "summary": "SBI data leak hit 4,280 customers The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXFDdTFlUFhiT2pjRF9zT3BBQWk4dlpQbWxVZ1FGM1gzcjF5andXUHo2ZjlDYkpPMG5OR1RzYmN6UXhBWmdBX1ZRMGNMVEVRQm9na3VPbnlNLUp5WnZVUWNCY2ZMWDA4N2N4b05IZ0Y4RVp0RDhTek9Wa3JoRl9kNm5QR1DSAYoBQVVfeXFMTjkyUmw4MHFJSmJVbFBzcVJzbC1yeWZ1QzROYS14V2Fad0Z1TktkQTdLTVVNZ0pWb2VpQ01QQ1B4ZEtYX2xTTGw3eWxJYTU5U1BqUUxDa3FidVB6TVdzeUxLRXlmcUNyMTRaMGF4UW1NaFZhZzdfbmplenFBSS1IUWtseFpOVERaSGZ3?oc=5",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-29T22:02:38+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Apple users in India issued second high-security alert in one week by CERT-In over vulnerabilities - Erithazhal News",
+      "summary": "Apple users in India issued second high-security alert in one week by CERT-In over vulnerabilities Erithazhal News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11RjZDX0huRHZGVWZsZHpHZDV1N01TUlF1YUxYM2dHa0dfTXNJSE14MHM2NGFMTnFxQ0dSRkh5NDg2MWRXTjFMNWlIS0RMQWRuclZ3?oc=5",
+      "source": "Erithazhal News",
+      "publishedAt": "2026-12-29T14:54:42+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Vobis ARC Earns Forbes India presents DGEMS 2026 Recognition for AI and Cybersecurity Innovation - ANI News",
+      "summary": "Vobis ARC Earns Forbes India presents DGEMS 2026 Recognition for AI and Cybersecurity Innovation ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1I4UzlQaWhDRkk5Q05wNFV3ZE5IejhSWVF4Z1RPMWdERy1Kc0ktTVBvc1Y0ODQ0RlVhY3FZb1p1YjFLTXVKNG5ERGpiT054YlE0ME50ZFpNR01iREFnbERqNTBWbVY4R2Jod0pHQWhCSWF4ZG9JSXppNW1pYlJFRFRYd1F6MFdaaWlVeEt6enpZaktfRkJyMXFYS3BOSlJiSGp3UE4xR24wLXhIVW83bVFwcGZYekFaT0VYeEZ3U2gxR3Nrd1RSRUU0VG4tdTg0d1Zid3pBUDlOMy1GQWZwM1BR?oc=5",
+      "source": "ANI News",
+      "publishedAt": "2026-12-29T14:32:11+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "iPhone, iPad users beware: India flags Apple security flaws, urges immediate update - Gulf News",
+      "summary": "iPhone, iPad users beware: India flags Apple security flaws, urges immediate update Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR2JJRW5mNmJqcVlYaV9LcGg3OWxVZjBnM3BZMTExYlFZek5DRUd0SVZUWWNKZnpQUmctMHJlbEJTdzdsZjktLWdOUm1rWldRaDVFbGlDNEd4OHdDRGthOUlsQzRjUlB2b3gyV3hxMXhkVGljczhyNUhBZVFKSU4wSVdlOUZXWUtVamVrRWt5SmxuWmgzbDd2eVFDbmpDWU9WVHRrNTZDQUh1eVFUM0o2cDlXWVBkR3V6VnRDbjBSUm5PUdIB0gFBVV95cUxOaEFIdGhCbHZmMkRmV1RjbXlFWE1oeUZjTG1kMmhHdkU1R0tkVFdLREltZXpWT0dSNVhrRFplbWlfLVYwYjhHM05VVXhtOWZoRV81S1dUS1l3d2llRmFWWFY2bHBKcnVkNFF1N2FRTGpxYjZiMFFQY1ljRmtKODMxdGEyS3AwdHRhZWVaVnlZR24ySkZ2RkQyQWRfSEU3by1ZaXpkUnNwbnJ6SjdkR2FnSGNsTm9MSXh0X2NmRHVlcUpab3UxVEVnUkxLOFBnemlKV1E?oc=5",
+      "source": "Gulf News",
+      "publishedAt": "2026-12-29T12:34:37+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India’s Central Bank Plans Tighter Cybersecurity Oversight - Bloomberg.com",
+      "summary": "India’s Central Bank Plans Tighter Cybersecurity Oversight Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHZiMFVsVVlmTnk3S3daSGNIR09KUjFSaHRNeUU4V3ZYM3hCVFhIWkNiMGkwMldDMEVNZng2blNXbWkwX0sxODJZVEFza0JPZ1A5bE9VekxFODNrdVU2dnAwRTBUREg3ODQwclQzeWlHc2JMM0w5RzR0NGVCamtsWFgxbF9palJtWklPcXNhUXctV3RTYjdZYTNmNmZUalNBYXU2QlRxeW84clZtRWc?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-29T12:23:32+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "5 Indian Cybersecurity Companies Strengthening Digital Security Amid Rising Cyberattacks - IT Voice Media",
+      "summary": "5 Indian Cybersecurity Companies Strengthening Digital Security Amid Rising Cyberattacks IT Voice Media",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajMtWThkc1M1RVA1YWUtaU5yQ1FVSTRIemtFaV8zN0RxNi0xSWhGWFhoRjFzeGNUTDl6U3gtZFdZMzE2cWtCVThMeWRqbW5fZmphcE5iMEptN2lrMUExZjlWRDJzR09nZTBWSHNkaGxsMXF6RmtDdFNwOWZhdW1ETkRmcVdFSDVJRlJrZkFVeVNtT3lSRFU3MlBIX1lvZVY2c1VkMWt0SUh3NTU2Y1lPVTI5SktQOWNsa1N5a3ZxZw?oc=5",
+      "source": "IT Voice Media",
+      "publishedAt": "2026-12-29T12:19:23+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI Digital Services Disrupted For Over 5 Hours Amid Cyber Incidents In Indian Banking - Outlook India",
+      "summary": "SBI Digital Services Disrupted For Over 5 Hours Amid Cyber Incidents In Indian Banking Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTRiLVF4WW9fQ2txenI3bndaRFBrY2Mwc3JuVHJ5UGJsby1PTXZ4LXE0ajdaNDViMTE1cDcydXB3R0pUaTE3UW4yYWNvd2JOcDlOZHdnRmlEbjFYeUNQZUVNYXdXRTdRTjZkTnlNTEFCbndWSENiLXR3MV9mX2hvMVVwTWtYQ1ZuT3hSRGZ2bHJXWFltckMzWldJOWNUb3FrdmhJQ05vMjlRLTI2TWVDNzUwSkV5UUROaUxWRmUzM0hnUdIBzwFBVV95cUxQZ2VlQ0xhZEVNdk80cjJteUpNbHRQMU5OWjBfRHNqSm92aTM0YkZpSEw3VW1mamN6TUFvcmw3NllUa045WTJBZENHNUhkTDJ6a3ctbnd0MWhPZ3lCQ3pBZUJZdjM4dDhWQjhNdFdqN3BmNEl1S0txTUNrY1pzMnZ0YzlmZmlUdDNXUzVnN3FuMXBCQWxOamNlMWNlbmxoWFpyUEZjcl9FT0lnUWFmOUM4cktnVFJQcDczQkU1VTNfS3hKMUxxUjItR2pvRG5ybE0?oc=5",
+      "source": "Outlook India",
+      "publishedAt": "2026-12-29T11:41:50+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "RBI Directs Banks to Strengthen Cybersecurity Measures Amid Rising Digital Threats - LiveChennai",
+      "summary": "RBI Directs Banks to Strengthen Cybersecurity Measures Amid Rising Digital Threats LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWV9EYUVIbF9uZDdJUldReUhFTmVvSFloTjkwVFM0NWo5NWZhMmZ6QlZYcFRnT2RKcG1IZldLSlkwUHEyNV8yR2RORDNqLTVWSHp5V21KVjBCejNxQ2lIVHZsZUxEUQ?oc=5",
+      "source": "LiveChennai",
+      "publishedAt": "2026-12-29T10:47:35+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "CERT-In Issues High-Security Alert for Apple Devices; iPhone, iPad and Mac Users Told to Update Immediately - NKTV",
+      "summary": "CERT-In Issues High-Security Alert for Apple Devices; iPhone, iPad and Mac Users Told to Update Immediately NKTV",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNC1FTGR4ZEt6QWw0akRWNzRzRWNBbVgzbGg5dnl2SjFoaUFVVnVGbDNyWmhMa3JGVmpmUTdsR2ZvMmtWSGZDdVNtQUEzem5ScXJ3cndDMkVfTWlaX0cyY0cxbkJPNEFzSnlMdkw5SmFXOUZPV1hlX3N0RlQ0YmpSczNKd0NSLV9KMXhKLW9jbkdPT2RZd3ZVTFpqYzY2R3ZSczdyTmI0TmRVOGxhUlFsd1d0aDBTaXpLVW5BOVJMVFhsc3E3?oc=5",
+      "source": "NKTV",
+      "publishedAt": "2026-12-29T09:21:46+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI data breach affected 4,280 customers, govt tells Lok Sabha; 3.75 lakh records reported - The Pioneer",
+      "summary": "SBI data breach affected 4,280 customers, govt tells Lok Sabha; 3.75 lakh records reported The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnBKUEQ5TVJFMjFzSUFQdWdZdHpXczRTNlZydTZSTGZEQ0tuemc5bUVKd09waEpzUS0xcVA5SjgxbGZUSElrNVU2UDZCZVZxb1pwN1FJaEVqNEYzMFZrRlJnQ0tmWmhkcEZSOFJVT1FOelVydDc2Y2FkbHVleDF0bWdzdjUyNThUaGg5em12ZVcwUl9jSXZsYTd2X0xtQ2hoVGhhUW9JaDJYbkZMbDBz0gG8AUFVX3lxTE0wdFprRWMxdThIcmluN3JkMDY3OG8xZ3ZHbFZNSVJRX1N2UW96aWt6dXNYeEpwSjV6LTZYd181QnFFUGh0aXMxelUtdEFhY19wZDNWTGZ0NmloUUlWM3lHcXZMY29LTTVZaTRvSWNENERVeTVWOXdMVEp4UDVrT2FpTF9SR1lleHgxVU9lYV9WRnNZWE9rTmpQRkhHNzJVcUlyWnhHN3NLRDNIUktBWmdGT3BQZFhSQ0FKWGx5?oc=5",
+      "source": "The Pioneer",
+      "publishedAt": "2026-12-29T08:49:59+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Info Edge confirms Jeevansathi hit by cybersecurity incident; in BSE exchange filing company says: Incide - The Times of India",
+      "summary": "Info Edge confirms Jeevansathi hit by cybersecurity incident; in BSE exchange filing company says: Incide The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPTHFDRHlXN2dHaXkzUGxUVEZ3TV9VVlZidU8zQnVpUGJQM3RERUI3a0UzaHF0WkY2V05mWmFCdWFlOWRnZXlpMlk5MFFCbGdKbmd4YS1SallKMVQyOThBUnB5UElUWUZLNGo0ejJqMzNLSEo3TG9YclhrVzQzbXBPQWdaWTdycU5BMzZ2UmVHc2lRRC0xWHpCdGQyRC1FT1YtU1NVRHltNG50cnV6NGg2NnFGaTZKMDluUVdhUTkyT1o1a2VnQnRFNUlHMnVobG1GM0RRSnhoUWhiZ0FHYnFlV3NoZjQ4c3F3N2FmdGc2LWZ6bVZPVG9JSFZGenRnb0NsZDZyeE4tWHNJVDBSaUVIRVN0MjEyMVMzUG1oeVlPR25WOG5jUDlYTTlLa3dvTXZrang4ZmlpdDhBaloyLTZhaDJTdVltcjhhWmRBUzMxOVFVbFF6Ynk0VldiMnA5VEx2a1ZqZk1BOXYwRGhfeW1sNjZpRW5QbmtQRGV2U1F1bDc3UdIBhwNBVV95cUxQYWZiWV9FQUhiTFVORWQ1dG56YmhPQlVvNzJrcUdyYlJDSlA1RkZxNzhZUHNEQXVBY0Yyd0p0NlVza29pUG5NclhZempzSEpkcGpFd1RjYVA5Q2V2RXF1ZE44R2tnWFlmQV9GNXJSZHpsVzNiNV96VWREVDZncnRKNXNRVi1PZF9hQ0gwZ1BINmJwUldSTWRKSjN3ejVqM3hHQ212UzMybkVVeHU5Z2k5Y01kSTRLdE1zUXpQakVPTjhOZnowTWdtUFpyMDE5QkFMajBsczdtb0YxUHdTUXFXQmxJZzlmZjhlNXlTTmx3VXduSGFUbkZCVnI1NWJjbkJSOFRlajlIcnpwRXpNZTVsYnJQMGlDcV9GeDZudjktSGJIZENNeVp6UjI5Rm9yeExQSUY3U1c0SHp0dHBWWVdJcGJ6LTFpY1dzOUdVMkE2cndtNnlkelNJUHYtUGdBZUpqVjlKY2E1N3A4UWY1ZFhLbjBqNXVMMXlOdnlMVWFscTNQQmlEbGZn?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-29T08:41:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Government Issues High-Security Warning For iPhone, iPads, Apple Watches - NDTV",
+      "summary": "Government Issues High-Security Warning For iPhone, iPads, Apple Watches NDTV",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVZvN2xDVG8tMXo5LWhVa1RTTlN0Ukd5ZHpzSC1YbnR0dURFRlNEbnZta0FCcjMtdEZicHZxYmM5NnViZDRXdVdBWlVPSG5BZDBtd09rMjRMQlM2OXAtazFTX0FnWDVyTVhpR3U5RVBKbnhpYXF5d0loUmxoMlQ5ZzFkMHJhT1RyTVFDN3dxWFRBejlUVVhwLXRiMEprZEoycl9oNWtQZEtSRXpXYkZCddIBuAFBVV95cUxPd0ZIM3Ayb001RnJLd1FpdDgyVGN4MlIxYWg4czQ1N2VPMzZFa0lKd3B0aEh0Z3B5ekVpSGFHQ0p5S1hkU2MtQVk0WC13ajVISHNQc0s3bzhWWWlmUDJadmNHZ01IcEh2N1FoRnEtWUdMMm5RRmNzc1ZaQmNSekkzX1NBMUZHQXp3QVFyQnJiOWppaWxyc3MyNWdPX3dMTTF4djh4UHc2dW9OOUVLQUY3SXFJb1ZXTC1a?oc=5",
+      "source": "NDTV",
+      "publishedAt": "2026-12-29T08:01:24+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers - The Times of India",
+      "summary": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaWFBS25PdGxDWkdRRHpWajdKaHJ2S0doVG5zVWhIX3lPTnczSFhTMXhoMTYtOFJNUkNDTjRwb2plZjFwUjdabGFfNFRISkdBRVZJNGNTSGxjNWtGRkhMU0JrUENoMHFnTGdNLVpWUGNobDhWSUF0NkNCQlhGcm1vT2xudVpSYkVJTE1iMzV0QmpnWThwQ0RyMGFCOHFkY1JhN0xXVkxiM0RmdGxfdzZ0Q003TmRTVUZpOTNIaVBNUVpIQ3pFS3FoS2FLWGtFRVRudThqQkJhX05RMjFGcjQ4ZWFwQjN4eVF5QU5Sd1JBU0YyanctczEwNmZMbGRIWVBHelFhTEVFc1Y5WGZwaGNZ0gGUAkFVX3lxTFB2NUMwaENFNzVreW9OTjR0NlBadzRsODNXN2R4SHIxYXB6bjdnbkp5LWVlSVBJV2t3d2tjWnNFWWt2TWNHOXdhTUV1LUhjeXRNOUZaTU1PZkFGVmdLbGhnU0huR2N6V1BTT3NZZmstU3prVGd4MWpsUGpiYnlpRGNNUjNtR2lFYXhjMThjSzlzQXk5dU15RmF4YkhlNFRjZTZyMFNMV0R6N1h6SzlYQk95T3I4Yk5wSWd5TlZGUHpyRXdWXzk0SlNRenJoSERybFFJTUlfVTNRVGxQa3JzUU9vV3lQOWlFVExwWW1FUXFMSUZ0enlncVo1cUJTMjl1VEhyaXhyV0V5WDRram5CeFBtTVczTw?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-29T08:01:00+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services - bfsi.economictimes.indiatimes.com",
+      "summary": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXd6RzRDS3lBRl9lUnI4bEFWOGZSNEpxbk5laVVTZm9SQ2JuaExDSmRaYnVnSjNKOExiR3ZNODJXQ0JWMzczenRybmtpV2loTm5YNl9RUFE2VElUQ2hzZmNGWUVyc3NxOXNjakFYNW91dEtrUG5JOTYycWdMYjMwSGJIa1VlU0MzZzc5V1VUYU5HU204QlZKUmZ0QmJYVG1keUNidjJHUy1HN2pvTzl6enA1cVdkRnRjZ1kyUWRWRkttd2l4V2piTWYwdFpXeHZ3dHpURURMVUtQM05pM2ZIZnZib09zZ9IB6wFBVV95cUxNd01qdnRCdThjQkNFN0tfbzVjdXVLc0J5UHZ5S1I2YWpOc2JyRm1VQnJMV1U3NExEUHE0YnRKZzNOejZkQzdSQXY1a09FZVQ1blRTb1d4LTBGcHd4djlCMFhKNXM4cU9qTGVIc3VTZy1ydVFxbXFCbFE0RmNBRFNwdFpzdzVUME1oTjBlMERndER0eGVDdC1yd2FMb0ltcmNxdFFMdlFETHpjb2dRcFROS0JtWEtPZDlaTEtxYnhJcXg2clhlbGVYVl9md3JLVlZJOUtQcG9LZ25CeG8wckZvNmZmdkdsT2YyR1Bj?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-29T08:00:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity - cfo.economictimes.indiatimes.com",
+      "summary": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMFE0VF9nd0xxSHd5OW1QVnFHUjUxcEtkTHE3OHA1UE5qSEZwd0pNQXQzb3N6cXZiTEg0d3RDMTZUcENEa0JVZThGbjJ4QUROZ2ctN2VXbzVSMk81dVVYczdiY1Fjb0xHWXVtTDBQZy16c3ZvaWpKdUdIZWs5M01EcGJqcGVRakJNT010OUZLb0RtQWR0VFc1VGFFb1lZd0ZYaF9LVWVWVVZya2ZDLWR3Y0tZR0hYeWY3R2ZNZThPTF9yLTN1aVA00gHMAUFVX3lxTE9DaERNNDE3NWI1X1Z2MHUwLW01bFplRjJES3VNTTgzSlc4M3hMZmt4bmRISWo2d0NVaGRtaE5MZjZNZ050bjB2WDhSTmlTQllQcDluNE1ONzg3a2pPaXYtMHhIdG0xNWJmTUhyZGFRNTZHSXFUWVI3OUg5aUNtQThuMGNBVmZDd2JqckMxdXMxWDhNRVRfenQwSnZfNU10Y1ZZelVqVmZCSFpmbHl5NUN5SzVUTGExMmFpM1JZeE5Qd21DVVpmOXdNZlk2Tw?oc=5",
+      "source": "cfo.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-29T08:00:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "CreditAccess Grameen Reports Cybersecurity Incident Amid Rising Wave of Attacks on India’s Financial Institutions. - CXO Digitalpulse",
+      "summary": "CreditAccess Grameen Reports Cybersecurity Incident Amid Rising Wave of Attacks on India’s Financial Institutions. CXO Digitalpulse",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY2U0YUtyXzRfN21nN0sxZmN3SU5BZjNkRVptZjVLTzJUT193bm85YWJ3VThBQ00tVjBzVU5sRVlja0Y1TDJaaHlwMTROb3NHd3Jaazl4MVdPejhMeVAyamF1LXBSMF80Q1BiNXdwbTViTG9mOWoyNUlHVDRtV1NPR0tKYVFKLW1VNVdqSWZDZUpRWURCS2l0QUptbWVSUWx1SnZITElCVEhPVV9pYkppVFZ5SnRja0xLeDBmRTZMcURoU29yTXNraXBqMTZ0RnpLSTB4NWEzbmJNZHJ5Z0E?oc=5",
+      "source": "CXO Digitalpulse",
+      "publishedAt": "2026-12-29T07:33:55+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected. - CXO Digitalpulse",
+      "summary": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected. CXO Digitalpulse",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUZlVVlCQ201M2k3X1daUEpnbGpHMk1WZzhURHJLNWtCS2lsSlVWUlZlY09LemRrOFBCUm9ET1FOXzBwQ1hqdkMwZllzZXJReE1EWUpDcFZESUxPYlNzNFIxTVcwWDFtelZYVEpfd3JmZkREM0hWOEowaDRiTF9oZnFHTVB1aGpEdkVzUUF5MW9qcmRzLWRRVnczWGZGSjhMdzFGZ3Zzd2ZtcktobnhzZlB4WHpuVmRscEJaclVBVQ?oc=5",
+      "source": "CXO Digitalpulse",
+      "publishedAt": "2026-12-29T07:29:16+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident - Analytics India Magazine",
+      "summary": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdUdudFo0R1VnWmF5bi1BQUhxb3hZZG11Z1QxeHA0clRaN0YxY18tajhhYmJCWWxzTnlCZGtmaXNEZUo0WS16ZG51dGVLZEdRUHZhSDJ4MFlUR2JaTzdFbmJZRk5tVllHTHpKWXhmaUNadVItcm1iaEtwZ0pidHZ6VWlFZUFsdGVZd2JuU1d1clhwQkx5czJFR2E4RlZVNF96dkk0Q3hGd0Y3WGxrbXlvUWd6emNnN1ZYVFFCamVmLUV0UzFWLVI1TXVzbw?oc=5",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-29T07:02:24+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Jeevansathi Hit By Cyberattack, Info Edge Confirms Data Breach - The Hans India",
+      "summary": "Jeevansathi Hit By Cyberattack, Info Edge Confirms Data Breach The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWprNXIzNktGdzAwTTQyRWlfcTJGNXVBQnpnVlBDaFdkVVktUXZ5SWNNeWtCdXpndlZJUGs1NVRxRlM0VllNMFdxRjdJMWFDRmpJV1o1NmVGb0d1dmhwZmlMamZwdFFsRlNMSmhhR0VYWk1QVllPdFYweGh6Z1FlajNBc0RNQ0xpWTZ6enBDdkRTVVczdzVOMkV5aTUyc0VBS2N5V3lB0gGrAUFVX3lxTFAzaFR2bWc3eEZDMkx4aWVVVUp1LUlzUWpENjRMNUl0OUt4SzZsWTA4MTBYMkd1Wi1sOUZHdG80RVdnUUVfbGxJZndPZ2Vucm9RVzBRTFRRb1dGbTlRc18xSjNoWExiQlRsSXo2ajllTEVtbHhxdkFsTnM4WEpCTmxhemNsNktiOGx0aHc3ZjFpbTY3QlV2YUtsc2I3ckR3QnN0MktEUjNvX0hOUQ?oc=5",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-29T06:54:36+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cybersecurity Alert At Info Edge: Jeevansathi And Zwayam Systems Face Unauthorised Access - Mashable India",
+      "summary": "Cybersecurity Alert At Info Edge: Jeevansathi And Zwayam Systems Face Unauthorised Access Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQi1qY3RlY1ZJYlN4ZGdnaGJscHdFSXhxWDlDWmM3NE9mTEtVV1piV0E0ZVY1MkY4Y3h3QjJZdG13R3lia2F2SVkweDV5UWdZRzY0SEw4MkQ5TGNabUFGMG1YNko3cEcyOHU3dzBBVEQtTE9CSzk4dmd2aWdEZVJBRzZlekplMXYycHd4eUc5Ny1EVlFsYURPS0xyWHExaUhGMHRCZjVvbEdLaWNBUElKbVlaX1NPa1ZDck5KREljdlRkdw?oc=5",
+      "source": "Mashable India",
+      "publishedAt": "2026-12-29T06:38:53+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Data of 4,280 SBI customers affected in dark web exposure: Govt - The Hans India",
+      "summary": "Data of 4,280 SBI customers affected in dark web exposure: Govt The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVi1GVFB6S3lzYjVBd1BQcWM2dWtlYmZnTFQza1ZYTUdld19qQTJiTDZOYzlIZGtqcE43ZEFJOTQyWE5jRkhlcHZGTWVIbVM2U0QzZGdwYmlpUzU2U2ZQTy1YOFR3RjlsOEFHY2Q4dWt4c0VVTUc3a20xRnZpd3hfMTI1QjBXWlE0VWk4YzNFM1BUN2VJZjd1Mm1nN3JHRVhMd3BSMlFXU3V0RkltNXdMTUFKTFM0WlXSAbcBQVVfeXFMUFYtRlRQekt5c2I1QXdQUHFjNnVrZWJmZ0xUM2tWWE1HZXdfakEyYkw2TmM5SGRranBON2RBSTk0MlhOY0ZIZXB2Rk1lSG1TNlNEM2RncGJpaVM1NlNmUE8tWDhUd0Y5bDhBR2NkOHVreHNFVU1HN2ttMUZ2aXd4XzEyNUIwV1pRNFVpOGMzRTNQVDdlSWY3dTJtZzdyR0VYTHdwUjJRV1N1dEZJbTV3TE1BSkxTNFpV?oc=5",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-29T05:55:04+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Apple users in India face 2nd security alert in a week as hackers exploit software flaw - CNBC TV18",
+      "summary": "Apple users in India face 2nd security alert in a week as hackers exploit software flaw CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGhwR1c2RkozMFZSMVExdmtiRm82LXAzVTNWNXdHbjBKMEEyT2M4Zko3ZVJVM0hBVThfZjczYWM4c244MGI2dlVreF9ldHgyMjhZdzRsa3VfcmZpMHVLVy0zQXlqLTYxazdCSHhxYU5xdTFFTU5zOF9QaGJKamI4c1dNWWMya3FnRE95MDRZUDYtRG1sbzU5WWs3N1Y5dk9hcW5vdS03WldyOGR2dnVieVpXZXBhUVRJUVZFSE9sTUZ5Q1BvQTdsTGVvc0FzSkNod0HSAdcBQVVfeXFMT0QzNlVPUGt2dWJBdTA3bk42aU5xSHRKOXV3a1pNdldTVlJHSUJQOU5TbVZpV1p2NncwQ3dxcUFJUWY3ZW1Cc3AxWWVhTWloNllfQXNkTUNCSFFscjVFTHJsbk1fLXRpR0RuZEE4SjdYbTNYOGFKTmVxNVFySmpCRmhQRGdNSGRQWWtaTnBkeDdOeGREOVF2SmcxekJLZXpXQ1lGUzZDR2RkWnJIbld2YkhzUXJBbWRuNGVOTDNMdGN6SWtfTmtGa3VuSXJjYmdra2FoRTd4Zkk?oc=5",
+      "source": "CNBC TV18",
+      "publishedAt": "2026-12-29T05:40:56+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Global organizations face rising cyberattacks and tech outages in AI era - TechGig",
+      "summary": "Global organizations face rising cyberattacks and tech outages in AI era TechGig",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjR2OHFicW1xTklSUDlncDFia3hMWHJoZFp0aW0weElaa3VZTEF6V2lZZXRTUmZ6ZG9nNU5xdFBycjdMbzlNNzFmQ1Jqell5dG14Rm8xSFhoanNmcVlqZXpROUZhd3hCeHVMZ0ZrSG02TzdPNUVoSlA1VW85cFd3dnh4Zm9leW56LWV6d0pkZWtTUXpfSFY3VGxZZFdiRjE2X3RzczRLUmZpQ0RMUV9VaFVGUlFZeUZ3clRBclFn0gHDAUFVX3lxTFBFREFsTklKQ2xleDdOUlVNN2ZvWFlMQzRnUmxGQy04RXN3UW52U1R6ckl0LXhnSURJZEJjVWpPdmpnTjBlUEZZMXhHWFB0Vkp4VGhXT2hua0pTcWpBb3hScldpQWIxYUJUcXJYX2NxeExGS2lIWHB3S1JvMDlobFpCS0RjaGN2dkhQRlN6LXVJUWhRME01eEVpUVpyZ25tTVB3MERWS0pMaWdzMEpwb2dEN3lnX3JqUWFxcnRRa29sYm10Yw?oc=5",
+      "source": "TechGig",
+      "publishedAt": "2026-12-29T04:58:30+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Government issues security alert for Apple users in India over active exploits - TechGig",
+      "summary": "Government issues security alert for Apple users in India over active exploits TechGig",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3Roa09BeVJWeXZ2cm4xQW1SQlBKTWZzNVE0d2wtTEhBUHN2Q3NXS09QRlhUN0JlWTU2TmlzYmtRM0lyNHlsZno4R3p1SEFZcklOX3d3NTRhTkUxZ2lobDNEOVlGbFA0Mkc2MFhfNWhfS2Z3QUdzTlRqMzNSOGNHXzRVbmlFQUF0RTJ1ZWNfVEJESEU0aUJmSV9nVVRNYXRHMkkzZVdwVUlxSVl2bXNPZWdBbWFFa3huT3pmelN4T2lvcUdOQUHSAcsBQVVfeXFMTTNpdi1aTC01WDB1MUpEM2RjRGNZWXNGSVVJTDMwb0NOclN3WVp2bmpVN3hXdTFKbjRGcXZMRU50NlUzdWEtVXJKRzF1X0tGMUxZMGpkVDNJYW13TWNlR3VnY0gxOEI5d0JnaFhxejNSN2xDUURORFFROU10MzVTU1JtMVVVbm9RNDgtVDZwWG9HWE81R3BnZlNtTzg4bE12MDFCc2xVcU5Zak5HU0VKN2NtakNLeDloU0pQV1FZSnl4LWpweGlYak1yaU0?oc=5",
+      "source": "TechGig",
+      "publishedAt": "2026-12-29T04:58:28+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount - The Indian Express",
+      "summary": "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXI5YnVzbHc3NGctRkJQU0FQejJHWUFXaThkZ2paRXpjMFBiS21DMXR0RmthZzRkS2NNNlhtemtHNHRxVXBiblFYc00ySUg1R2hUSFR6dFJjU2lvVEZsWUw2V3d6aXdfSDg2TVF4TzRsVzh5YTNfS1hzRUZHNWlMQ1djSmlPSnRrX1hPRl84eWpHdjZyZXN2Skd6bl9CRWZfWnFqanBqN1NCdC1JOFg5R3ZLeVk2ZVhOdzdNYXlLVWlGWDZOckJaOXN0M3EyaElJUWs5djg2akY0MTN1TDB6WVQyUDNHaWlNZE1n0gHyAUFVX3lxTE8xV29fdEc3VE5iamd2TnFnZVExMUpQeFFXbE8tVlNva3k5NlREVWdLR3JQZlYzMkpZNmpZN2RvLUZ2T21GMVByN2xMc1I0ZjVoaXgtb2xaS0t1SGNxU1RXdG9wc3VmNGdRNkhMeTlQdmdOVlZpVk5DX0NvaVFKM2tRRDFwNHlMTGxoRWRoTEpPSlZLY3RpZ3BtRHpNRzk2N2UxRXlxUUhaaGxNOTVoSFIzZi1VcVZsVnN1UnpMc0N5UFRkUnVfZzAwYlRqQ1NUamozS25nd2J6dTQzeW8ydERReERaZDFKQU50TWlrcmNRT3Nn?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-29T04:11:22+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI data breach: 4,280 customers' records exposed on dark web, government confirms - Firstpost",
+      "summary": "SBI data breach: 4,280 customers' records exposed on dark web, government confirms Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnFBYjBVNVpyU1IxaDY0azVjSWFuUVh6OGEzX3JTdXp2Z0pnWEhJb2hXUTU0T1ZUSV8tTXF1Rk1YQ1Zwd2xiaGdzUTZOalFCNE9HZnBaSkZoZVRkOEJrc2VuNi1FQmVGelBvbkNXUWFwREdRRGFuZGJxTEhYVlpJUDI5N3hUc3VnT25DcWk3WlpkUnp5cDRBcDBQOEJSSXV10gGmAUFVX3lxTE44d29qaG84Ump1MUg2V2xvRWd3aGg2N1ZwTVpYeGpCcEV4aHhYNUI5N1NvbV9zcWlfbU8yNXd0NTVYUk1zNWNBVGtLZDFBM1BITHo4aldvYVZMR0NncHpmaUVLbDE4R1hlbFJBbHB6YWVVSktSUGNieHVoc3RDVFNhVFpYNW9Yei01MTFkMXVMN2hiNkdDZmJ4RUdCa0hlQU5TVXdRQnc?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-29T03:55:48+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "RBI asks banks to tighten cybersecurity - The New Indian Express",
+      "summary": "RBI asks banks to tighten cybersecurity The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmRzUXpPTE9OMWdDRFhBSVdUZ1VxQ0tQT0ZpZGtkVFlGZUN4N3VhbUV0Wkpqa1c4T2c5Y0JXd19BdVl4aHZJU1A3bEFyS01wT2JYazFZZnd1VHBLZkVsaGs0Mjg1NVZKd3RLSndha2tJWVgtQnczTzZDbElDOHd0RTBrQ1JJNmZhNUhnX28tV1VGdER4Qk16QdIBpgFBVV95cUxQV3VuVW5CUmRPOFh2NWYtQ3Q1YnRrT1RkX1pVem9CbTZ4cWR1NEVXNWJhSWl1TnB3OTdBdklncS1ZNEREVWhPT1A3Tnc5WXFhbUgyUERqbXZiWDFNNVdWTmRQVGtPQXA3RmJPTUtIYWJmc2k5MkJhRVF1a3REZ1dJVFV5dVBQOENtQzNtVUVWejVrbG5jWXd5cEx1M0xGM2lXaFFaaU9B?oc=5",
+      "source": "The New Indian Express",
+      "publishedAt": "2026-12-29T03:00:16+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India urges banks to bolster protection following recent breaches - Free Malaysia Today",
+      "summary": "India urges banks to bolster protection following recent breaches Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUpsbVF2MThrNV9ZenFZNE8zNXVFc1k3TFk0Q0tqVU1ub1ZxTHZrTnhPaG5Vdk5MTXdLaGdTUnV0dHdTR0lQTnd3c0VNTTdVY25HNnZ3cDFoMHROLUZPSmQ4eW5vZkxCaE1lTHpicU9FbHhrZkFZMFFCaW5EV0ZNZnVMQ3ZKNGxIZ01QVmR0S25ZSlNSaXJ1YlA1cVROakVUYlkwUk0xVUd3S3FkX0xOMHZqT0RRc1NBMF9TNDR0NUx2ZVE?oc=5",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-29T01:39:42+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cybersecurity Incidents Target Bandhan Bank and Info Edge Platforms, Raising Concerns Over Digital Security and Data Protection - FOEJ Media",
+      "summary": "Cybersecurity Incidents Target Bandhan Bank and Info Edge Platforms, Raising Concerns Over Digital Security and Data Protection FOEJ Media",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZmRIMFA5cUc2YWVrVkctYnhBMEFQdkxLR25ySERtcDh6TUh3WS0tdFdTaGRTSXhoTFJSRDVtZzlEV3RCaWpjdncwQQ?oc=5",
+      "source": "FOEJ Media",
+      "publishedAt": "2026-12-29T01:26:51+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Info Edge reports cyber security incidents at Jeevansathi and subsidiary Zwayam - Goa Chronicle",
+      "summary": "Info Edge reports cyber security incidents at Jeevansathi and subsidiary Zwayam Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMW9fbWlPR0EwOUhBMHlWZERjckNfTEZnWHQ4d2JpMkNScE0xdlhHazdIV2hkSTJrTHN0Q3NvQWRSaTVKWFhWMzk3ZUVEZk5UMGlFZUJVWWxtd1lpN0lMTzdEU3NpcUYyR0l4c3pmMU9GM2tPSXdjTUEyRlAzZmhEb0NrUmZHeENFQ3llRlZoczVuWVJSTXdNSUxSX2FGSkxPaEtBZjNBSTk?oc=5",
+      "source": "Goa Chronicle",
+      "publishedAt": "2026-12-29T01:14:33+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank reports cybersecurity incident, says no impact on operations - The Economic Times",
+      "summary": "Axis Bank reports cybersecurity incident, says no impact on operations The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXR5eF92ZzI2UVY3QXVDaTBsZmN3eldLMTNDMU1OeHhQTTBZUU8zcnFEdzZLdHpnRzhuTDlzTzFBM0tVdk9HMWtxN2ZDNGd0UlhrblV0aVhSUDJ6bVdIZXF4ZVR4YnRMcGpQR0ZBMWRNbjFIbmlSQnQ0dVFlLVE3eE95Qk5sY3FfRF9SVWZqb29jc3RoNFV6UWk2bUxacENhTkJmanFid3o1YWpZejdIaGwtVTFsWnpWN2lCUUFTbzBCSER6dXd5bEVhemFKeW8yZHpOYWotUW96ZHPSAeABQVVfeXFMT1RyMUg1SW00c2lsdFJFakFIWU5NQXRraFZ5OURYMHJGdFlpY1ZzcVk2VzBHY0IyYTZ6Vm84S0JQZ3Fqb21rUjBIcnRad2dCc0piRVlHeGpJUDE0ZWs1SXRWYmJReTNUdlpYMzJieDhMN2pTempiUExaX19NVklhVzdEQXZJeG8wdE1DM1dkSkdoMndUZmQ1RlhRaTN3OEFfWEFMc2ZjQUlYVEpGN1pST3JlTmxnNW1EWmxPcm5LUlhEb3RtMVlmek84c1VZVW9RU3VUdEtrV3JkQTZIWnFEWUQ?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-29T01:01:55+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank lates to be hit by cybersecurity incident - The Times of India",
+      "summary": "Axis Bank lates to be hit by cybersecurity incident The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa2xaV0lOcjRFWXRXUVhTUkw4dTJQOGF1dzNia1NUbmNIaUY4MjR0LVVBVGtPSFJ6QWJnSjhJYjcyN0toZ3oxS3FaTlhnMVNGR0pUbXZTUjFaUkVrQWN2Z1h4U09odHRiLTJUQXNxQ0dqRU95RGJJTkxHWi1hZVB6MGJYN2laS19vNUw0aWNxWWlGejJDb2lLcktUdjcxZDRYMjJ1aFNwQjczT3AyaG1wVWtvZlpNMWNJUWRhb2o1RjhJZ3pfSzI0ZndCRS1YdTUyN3M00gHYAUFVX3lxTE1WbWVLS0FiemlTQlNiTW5pN3lkTjJSQU1MQml3YjJPMUZuUXJiNS00Rk1aaEJZQU9xcFlucVNqd3B4S0EtX1g1dndIdnRPeThnUi1UQ2NudUZKbl9MbWZxUU96WXdmQmFNYWhmRmxxVXNaU3E5ZU5oLTY5YTJHSnJ1UDVhQlVzc0d0VDJCNmtnZElaSXlnemtBT1dlemhubk1MbFlUeGlYVlZOQXpWRm1LZWZ0VjRJVlNXdERzeTBlRnhybDcxYjZCVjhNQWJMU3BoSjNOLTk5cg?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-28T17:44:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt - Livemint",
+      "summary": "Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt Livemint",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWU5rRHFSYm5YSjNrSF9TWFoybjBLamtrZlJTWDdPWlVhWC1XNXNBMXE4eVd0anNFQmt5TkgwbTVTS1FGY0R5UDJGa1ZWUGtUUTFrNFVobmtuYUtkZVJkWDI5UVhBYU5PcUduUTZNc1pnNm4zZmtXcERJMFVkNEQ2SVItWjFObFhYdzJ0LXo4TWJwNS1MTFlTdjNTcXVGNzhPZ1JDZXVWSnJnOUxVTGlyc2pIV1hBRlRoZHEtN2I5cU5ZYTVFdHFEdHR0N1NTczB5RzJ0MW5HWDNJSDh2VWlraWNEbUFMcGx2X2dkN2l6eVRKcFllaS1fcDVjVmZ4bzVkNEJz0gGIAkFVX3lxTFBjUGhlOVBuNFRSaUlFRU5mZmJnWlQ0cXFHUDZMMmZzX3hyd1VtSXlUVzdDQ3VrVUUzaEdkVExNa2J3c1BxbXpycVFjU3ZMYjBtdzN4eW43b0dPOWlBanJhcEFLVWlsbGxYY1JMazdXMXpnaExaNnBIb0RUaUZPckE5bUt4dVB5LU1kZEE5cFgya1A4TmlyT21fVjhoVkRkVGNJRlNrSlJwQ1ZBRE9ib3R6XzFQbnhPVWNVSGlsV2p2SWlfM19LZWVZblRpaVFwVjUzc0xwa0xOTWlBSkE0Qk9sV0xGOW5HWTNIa3VXUmU4RnVYTXJ3a3N5ZGxLRW5KSXBnVHQ5VkViVA?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-28T17:34:55+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India asks state-run banks to review cybersecurity preparedness after recent breaches - Reuters",
+      "summary": "India asks state-run banks to review cybersecurity preparedness after recent breaches Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzU2ZGFaaVo4ZWlqaVN5eUN2OWZYNEx0TzBkRk9oVDdIQ2dSZnJEWnIxSzVua05xLWpqbGlQQzk2OGkybnhuQ2s5U1Riand3OF9oR045Z2x3dnlhM0hnQnJSTE5rNlN2aldiSnBfX1I1YmdqSFJLV1hqODNyclh5Q05qWk90b1ZUc294eVdNV0tyeml4QVBlNzl5NU55aERrczF5ZkpQTEEtbzVoN19lTFRVWEJmUmY1cXhMZmp3?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28T17:27:45+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "CreditAccess Grameen reports cyber security incident, says no financial impact on company or customers - Goa Chronicle",
+      "summary": "CreditAccess Grameen reports cyber security incident, says no financial impact on company or customers Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEZYRnB5RkJtZ0RVT0VRcmtYa3UzR3pqZzM1YUhVRVlSRHNqc0ZVa0kyVmQxV2NTdV9GS0VBVGRjRjVqeFluUEVWSURKc1NCMmVvVEJ2RWdBeUdndnV0T3BvYWlzSnBMREFrTjFVU1hrN3VHbmhJWm13aFVSeDBOMy1NM1VWcmVwYlFTd0RJdkJ3NlVUQ2dxV3BOY2hUY0tjTDFQRUJKNk5KSXljR1gydks2a3l3NV8tVTJuV0xMSExGemxQSFE?oc=5",
+      "source": "Goa Chronicle",
+      "publishedAt": "2026-12-28T17:13:04+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI Cyber Attack: 3,897 Customer Records Found on Dark Web,… - theopenpress.in",
+      "summary": "SBI Cyber Attack: 3,897 Customer Records Found on Dark Web,… theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KME4ySk13Z2JNTVlRUUozWjYwTVppSmhFWWZvaWdBbzVyYVJ5TU1taVUtaVg1ZVZ6bVM5cHNIYURYcUM4TlFZZi1oY2c5OUstZlFQX1lZUG1rWFhO?oc=5",
+      "source": "theopenpress.in",
+      "publishedAt": "2026-12-28T16:57:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Govt Gives Details On SBI Data Breach: 3.75 Lakh Records Reported, 4,280 Customers Affected - NDTV Profit",
+      "summary": "Govt Gives Details On SBI Data Breach: 3.75 Lakh Records Reported, 4,280 Customers Affected NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd0M2SHZQb1JaM2VqLUFwQzFKeW94RjYwYWx3RmpnM1FKSXBTcWxRcTNpam94c2cwZnhRQ3RDV0JCUW1kbWxWOXRySlY0RGhjcWE4akUyOUU2VW5NMEhJWTExRjk5RGdINEZtTG5NRjF0MDZuTU9MbzJibXZlME5GNzNYNHZiRE15MGZpeTgtM05ETnA4OGhXaTZlYlVXdjh3S0tCZXhub0E5Tm0zbGM3MlpWTVU0bDZiVTE3UXB3d0sya0wyaDJCREJuMEg1aTBTa2Nn0gHbAUFVX3lxTE9abEJoTFlXY1NnLWNzeVV6SzVwRVNWNExiS28zWTl2MXBhMTlLclkyTnh0eGQ3TkdDUkpXRU1mLWEzelBUSjQ1NjRkMG9aTmVNV1ppMzB1U1poQWQyRmJ2NThZWEkxLUVYTTNNSWFEOHpQb0FyZWRXU2lqR1lTQkVpT3FVUFNPZFhjNF9KcTZadGdUaDFjRGtfdXVFQlhrdVVtQTg1OXpkLTU5cmhWSWpmeGk1MVJTRUg0Z3gzbUJFaEZCRVdFODNNcjdPZ2xkWllDUHp2Q1RzdnlQVQ?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-28T16:26:52+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cyberattacks expose growing vulnerabilities for India - ET Entrepreneur",
+      "summary": "Cyberattacks expose growing vulnerabilities for India ET Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEhwb29tS0otTUs1eXdhZXJnOGxjVl9JYlRJcW95Z0lNWHlTeEV6WmJsZXhPV0xUcUdQZEJtLWNPWTFJSnNZeDhqSTV2VkNCR0ZtRnhNSFVwcW9xaS14Yy1jUFhod3hCU2JQOHlQTnlXOEpQZ3MxWXRhcTRKaWFhREQxYmRwVllKRWVZNEZVZklxSGNGNnRDUTBfSU43U2hsRkZldmROVHY0Mjd3VEZYWExTV0M1TWJBTkHSAb8BQVVfeXFMTzM0NVZxVjdtUVlwTktmX29pSGtuWlVXR01HU1oyNEp0LUlrSzZMUjBzblhsN2VyY09BeE4xbGpsZ2JrMzhvcTIwT3F1SGo4RDVzTDhqbV9BWTN6aHp6QnBBMll1Q1FSZ2Mtb243Z3VrUm5vQmVHNTZ6eFhVQmdmZnFsdjJHZG1BQ19XZXBRUFFrcHBNaEZaVzFlMTZ6UHhBczFKOVJSTUIxSzlVRE5iNlRHUHJMdHNqR0g3TW13cDg?oc=5",
+      "source": "ET Entrepreneur",
+      "publishedAt": "2026-12-28T15:08:54+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial secto - The Economic Times",
+      "summary": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial secto The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTBGYjFWdDdYelFCTUVRMlZWRW5pNmZkbWNDMUhSV25uaEtNdXp1ck5kU0pWWnI2eDNla2R6YXlBelZWbG0tRVlkRXR4djlMS0J4cFY3eDRYdWpsbnpVbWF1enRLSHotN0lVbTloY3M3cjNOWmpaY0dxbnZUQkdPd1ZIU0ZjRVBfMmx0cm10dTFPQmdoNDVlaE1kaDlFVVBGUmRTRnRxUXhrT3RQdmNRUC0wLUxySllPM2hBNjBpeEVhX1F5dExtTTljYTlOZlVxSGc0S0ZSek4yQ2VrMXBBU0w4LXp2MVRNSzIxR0xBTkwycU5GOGI1b1VBQzd3Y2Z0VktlTFJwNNIBjAJBVV95cUxOMG9UZTdvOU4wRTBHYmtBemJab2Y5NTQ2eXVkRHBGcVVEeERIWnFyR3J0WlNFTE9KQlVGZHB1YzMwa1BJU1B6bWFrODZsLWdWTWxwVXR3bVhEVFJ0TEZ5WEV6blpNbnRjUVpHaDNfVDFuczhSeFJOLXBFdXN4NlptQlVVLXg3Q2xvajA4TV9ORF9DZFh2QmliOGZaVEREZWJpY2U2ZEJRUzJUVDFRdVpCSTB0ZXdkUjFZbVhaLURqV0E2TGVLQ0JtYmI2MjNQMXBNbnVBQUpEMGlGM3FEbktLWE1ycEJOWnpUUmRTa2dOMUh3NXVhbV9oMFRub0lOckpUbFRLeE1ZX1pCZzEz?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-28T14:40:33+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Government issues security alert for Apple users in India; check if your device is affected - The Times of India",
+      "summary": "Government issues security alert for Apple users in India; check if your device is affected The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV01YREd5a0NOSFVRZUlQWFdtTWtIeFF6ZXprVFhwUTRiR2NKczY3aFpBM1NacklkU0w3TDZuTnpDcmc0M3dTQ1VKY2tuX05mY1lUU25SeUZlZjJEenhhTldlNm5idHg0ZEY2N0lIeDBvVHUwZ0NwMlZwZ3hfU29iOExNQ2oxaW5lT1hUSTNEZS02NnZJWlMwc2pTZmNZVzBxcnZXM3ktaHoyd3d0UVc4UFI2aEVQSFhyREg1OGJxeHlSTHg3RWlIN0s1NEhuZ3BSdVZVYkpmTk0zcUZxOXk3R0F3Uk4zdVV1WDVNT2tRaDBwMU0xM2M2MmJiZnFhY1A3Vktv0gGIAkFVX3lxTE5zUmh6eFY0X3VKa0dKckJQdkQ0YmJCMmFlX2VmUTFLaFk3SFV2SkZkb1c2YWJTcmNfcWZLVV80MnhqZW5JSGk2RFpJZDVrT241SkNQc3hOeVluY2Rvd3IyVlVtREtqWFhyaFBVOG5BdEtncnpOMGlmVENxdGNwWGMzMXdiT1dNaXNGS0JCNVNMUWlBMkd1UUVvZGp4RlVUeTFtdEF4X3BxNmlwSUdaVFNSOWZOZjg3U2xIUlJOM2x6TDF1N1I1VW44T1VITW9Sbjh3MEVEYldReG5xSVdxeGM4b3RtbWw2YWNhOHFYZHg5cGdFdnRsY0hwcmdoUl9HdkJZSHB6cnhKbg?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-28T14:16:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI Data Breach On Dark Web: What Happened And How It Was Handled - Rediff.com",
+      "summary": "SBI Data Breach On Dark Web: What Happened And How It Was Handled Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEpLYW9feVFPUnA3aVh2NjdVLUFtX3NoRXdQMktXQmdpOXg4RWpsMWo1YzFyUGt6VXNfQjdoTlNfX3JBZ2NJZE9DRFVOQ0ZnZmFYdjhEWTJ6WGFOZDhPdUhoN1NTWS1PM1llZTZoLUs1ZERfVmctSEw0MExPck8xZnF1M0VXX0VZYjgwbkVmUkY0QXRfcVozNkVKeDZKbmc4dUc1WERFb9IBqgFBVV95cUxPRzhka1MxZUEyYzBuN3ZMU0RYWVBmUktaY2tlNG9JZ2JlajNIYUR4dVVoSld6NGt5TmJ5WHRiV0tYWXJrZ1FvUXB2bEIxeERqMlZCTTU3Qjc4enlEbGNYZ0c5UkI3TVdTN045N1pxbjdIVnlRZzlFdlFBU0pKVWZHQzVubDFWdXVBZk5rNEsxLXlVN3ctMmtrSXpQTTJnSzFuZHZ2MDRmY3ZDZw?oc=5",
+      "source": "Rediff.com",
+      "publishedAt": "2026-12-28T14:15:09+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cyber incidents puts India's banking defences to the test - Livemint",
+      "summary": "Cyber incidents puts India's banking defences to the test Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGlWTmozMlpNZ25QY0VJTHM4YXNGaE5CYjNFMEtlVWE0V3dTd0g3LW9FcmxlS1VoZWJ3UTZOWkJwbGJ2VU04MmNwMUxUdDNmRWlTSXRYR3B0SERPdHZnUXVUVHl5LTNtMmgwTTN5R2s0X3o0U2JYakFZczA3SWh6VWdidUpHN3BtNF85Q295Yzgya1FpeTN1QXUyXzlTY2c1QkFoeXJ5dU5FUdIBrwFBVV95cUxQMm1NbERJSEROZE1ONlBaLVpIbHZSWkJLc0NVSXNxenVvdnBjbkdxUUZLY281aFdGdjVmd3F2am80SWJROHQtUEdwQWROd25QbElPVm1pNEsxM3BpMVl2cl9lcFFnZHhla09DTW1qQzVjdFpuY3Z6WTFhV2o4YnZSeWlzWExoMjVFOUJCZjBIYVpJTnZEQm90eVlrQjZJYkdJNTI0LUhlSTdoaTNkRFh3?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-28T14:12:56+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bank of India Cybersecurity Incident: Shares Fall 5% - Business Outreach Magazine",
+      "summary": "Bank of India Cybersecurity Incident: Shares Fall 5% Business Outreach Magazine",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jLVhxTXpZdTI3ZExSRnlPWXNDVnpLU0JReTRENDNKeF9way16OXkyVnFnSFBFbEgxWEZwYm5BNHZWdFNkcjdadWtEQ2dZd24ybmVmTXFSZ2xsc3o2SkR1Nlp6TnRxalhXRlFEY0JyeTNxdzUzUkZGdg?oc=5",
+      "source": "Business Outreach Magazine",
+      "publishedAt": "2026-12-28T12:26:11+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Indias CERT-In Issues High-Severity Security Warning For iPhone, iPad & Mac Users: What You Need To Do Next - Free Press Journal",
+      "summary": "Indias CERT-In Issues High-Severity Security Warning For iPhone, iPad & Mac Users: What You Need To Do Next Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlVKOUdyUm4wOWF4b0pEVXBLakY0a1pZQzJPQTNyaHlMQzgwT3AxR3FGNFRCLUtiZXRtZ2c3OHc5SGZzUlkyZEwtZWtsLXdNeFZOVFM1aUpFU2dkbkxISUhOdl9jU2NjbjB2bFFkVlFhNFFJRFZMU3Z5d192Q2hBX0p4ZEw0bG4wS21mS1U4aVpYcW01bTlQVGJxaGJjWFJfUy1GR3BSRFVUSDY5cFhNcFdIR1NLZmlrOUZaUkQ3NHgxTVFkMFlkdEdsTXgwNWk1empFTGN0N3libG5nWDcw0gHkAUFVX3lxTE4xWUtqTVBXTnJxRmtKYjl0U3lEdlBBOTZBUDFmMGtzaVo2UmFWOVh0NHBIQVRqc2d2ZXZFMTlCVmZubmJITTdaalFQaEJadXRBbzRJT1FfN1JhbWFpTXZ0dVFfZUdxWGpWTDgwN0JhYmZGSWRwUFUwNlRxQ2hmWXpKdHdydElwNmJtclNWSWpHYnRoelZLRUs0dlotS29nLTROeUh2aXdhVm1GX2RuNktzSnZsZmZTcnVYZW9hZFIyTWFjSXpqaDBVb2N6c2pFalVIaVhVcktJcFZuRUZWZFNVam1Gcw?oc=5",
+      "source": "Free Press Journal",
+      "publishedAt": "2026-12-28T10:48:38+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India news: Cybersecurity incidents hit Indian banks, raising concerns over financial sector - DW.com",
+      "summary": "India news: Cybersecurity incidents hit Indian banks, raising concerns over financial sector DW.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHlQN0U1aXlCNGFFYm5NaGxsckZjcm42VXZxS2FUZUJsTW5EUFI0cFAteWNmNlIxNko1QU9KT3ZWQnhOeEloSlkwME9wLWFqa0J6Yy1JUHA4cHhtM3pxVnROb3o4TjMtZnVWelpyN09kejU4U0ZzZF9KRjlsek9ScHV0N1ZacXZYREh4YzJ0U3FhWEpOUm1BaGtCUQ?oc=5",
+      "source": "DW.com",
+      "publishedAt": "2026-12-28T10:37:47+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "From banking to healthcare, Asia-Pacific faces rising cybersecurity threats - Business Standard",
+      "summary": "From banking to healthcare, Asia-Pacific faces rising cybersecurity threats Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQkFvU2V5b3QtMU52cmszcHAtYTR4ZUJ0MTRnbS1BOVhTcTcxY2hOZFQycDVTbFJRUDRhQk56MFB3RjlhYjlfZ21oQ1VvaG8xNWN6QllmVmpYY09fMUoyemxrcHpjU1ZlRHBoOVV4RVVfd1pYekU4bm54SkI2N1drYnpIWk5MQmpjV1owZFd0SmRYTTlNX1NUWlNvTXNrX2F3eHdTRjkyNmZYSkN3c2NaQUJsVHdPSXdPTzZZYVVDUENGZXYxbS1HVGtZYmVyNWgyNlRvRUZnZHhaRVh5RlFfOFdXTdIB6AFBVV95cUxOVUJRWDc2OUlFejFsMXVGZGNCdUdjMkNVMVp0RGhxV25EX3NITDVTMEtFWW41dEZqSTdRLXoxZmdCdTZRdGxzdzFYcVBISWhqOVBPQUZCdGZKN2xMWUJPcnFjWUZYODdHSVhRT2lNcnhBclZMeDNSQjdIRnFOLVVKcmhOclJBZ215ZWVlTGdWOFVxVHRvSVVlZkV0N1d4QUdlUU4zMU1tU19hQlB1QWJoRFhQS19lQ2p4dTYyN3RLSmpGSUlBbGl3Y0U1M21HakZQYk1sQ0hjMnJaTkJCSzFLZDhJbUx3NzRv?oc=5",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-28T10:14:49+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India battles rising cyber threats as AI reshapes digital security landscape - The Sentinel - of this Land, for its People",
+      "summary": "India battles rising cyber threats as AI reshapes digital security landscape The Sentinel - of this Land, for its People",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkQ4Um5CekdQdE45NkU1OFNVVGw3UHFjbkpNeF82T2ZiaWE4VHA5QzQ5dzY2MGZrZWdFS3VtcDZRTmJ1S1hVbzVmbVdPX0lWOUYyM25QMG04UzVLb2JmeGNSckpTRDBzSEtXblZkMTNUMmpmUzNtZ0p2dVpaX3lJcWVFY3ZDUkdaakl5RUpqYVk3VUptc3dieTB2bWxsMTVhZzVWc3RxZm1KWGpuMjBndjA1bWd6TkdiRktuVVhRd0tISFh4NWh5VTF30gHXAUFVX3lxTE9tZy1BSFJXcGU0dWx1Y0VjYWhkbDBZQkRsSjlDQWNEY0stUTE4MlZSODduT1F2N19iRFhyeVlPY0VKQkgtYmZsNzlDZmZjcnpSYTR2Ul9HMmhCNUVWdEtPazdja2FZdDNTcVVIcXJOOU1vd2tFeDRhbDhSSktGSzFINnRkek8tYkpFckJ0dm9PeHdXRm1YS0g4ZFRybEhVU210U3k2MDdIOF9SMkdDM1FCWHVKR2VNWTdHeUhiSEpYbEIxenFhSkhrcmJfR243STkxV2huUVFv?oc=5",
+      "source": "The Sentinel - of this Land, for its People",
+      "publishedAt": "2026-12-28T09:03:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe - Livemint",
+      "summary": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-28T08:00:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Banking Cybersecurity: ASSOCHAM Flags Risks at Nine Bank - TICE News",
+      "summary": "Banking Cybersecurity: ASSOCHAM Flags Risks at Nine Bank TICE News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaHJ6dTVraTJDR3ZEaDNBZTNmYm5aS1A3OGg4YUdTbTAwUGMzWjVJN3ZOVDFMa1Axb3A1OExVaC1OdkhMODYwYmZIbmZOQVp1Z1dHY29TTzYxaWVHdkN4ck9VZUo3dkt3RkpGekFrbjhOM29rSFRaVnE4M2RRR2djQ2s0V0VWU3F1Zl9wUHhmRkx0MV96WWJuOWFSWjlMZV8yN1F2NXdRSkpweTJoSE9HZWJUQ1J4dmRHTVJIUzFfLVrSAcABQVVfeXFMTmhyenU1a2kyQ0d2RGgzQWUzZmJuWktQNzhoOGFHU20wMFBjM1o1STd2TlQxTGtQMW9wNThMVWgtTnZITDg2MGJmSG5mTkFadWdXR2NvU082MWllR3ZDeHJPVWVKN3ZLd0ZKRnpBa244TjNva0hUWlZxODNkUUdnY0NrNFdFVlNxdWZfcFB4ZkZMdDFfellibjlhUlo5TGVfMjdRdjV3UUpKcHkyaEhPR2ViVENSeHZkR01SSFMxXy1a?oc=5",
+      "source": "TICE News",
+      "publishedAt": "2026-12-28T07:49:47+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks - Firstpost",
+      "summary": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FhUUZzXzE4NGtGckJndjZ2WXUxOE5XcDB2UnhENmZVYlFGTTgyWGo1aExPQ3haZWozeU9YSEhWbmVpM3JXc3czMTRudm5NTktjdmNUS2JTYkFyRTZOUEpqMllkREpGVmR1VWpUUXFhN2RkZEkzRkV6cFIxUklYbGJseklZRkRSMm5pUWR2aUVpY0IwX1hxXzJta2VSR25iZVhmQjk1dV9seVdLZ1kxSkR1ZVpybkJNZWJtbEVFY9IBxAFBVV95cUxNSWdYOEVNVjluM3hzTmFlbmJEUDFxVHJsRENaWjZkbE9NdjZGcEFPcEJfSnJhcW52QnlJNndCT2lfMXVuM1pSdG9DLXozZVQ5QW5uRUttc3JCRWswcmJPdmNzcTQwOGFhQzV0b3hTNVlmZFFHa25uM2tidjVORWNuc05ja2JaMTZaaGZUb29NZDNqY1BCcjBPeWZxY1dIOVpGeUpyMmg0VzFoNkZMLXV6cHBQcWdvcmt4OUo1RE9US1dVVUxs?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-28T07:29:28+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bank of India shares fall nearly 4 per cent as lenders' cyber incident disclosures weigh on banking stocks - Goa Chronicle",
+      "summary": "Bank of India shares fall nearly 4 per cent as lenders' cyber incident disclosures weigh on banking stocks Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOEF1b2FwRVM5YjdsaW8yUXFzRHFqSFF2X2REVnF2dTZGQWduUUNZbU11aHpIa1lXY3ZyZEVPQ0Y2d3hEZ09WaTJwaW1mVi1OS1lycVQ2c0ktYjlFVTMyY2l1M3VVWHJtYTBRNUVTdmEwYTFCeWtIRU94bFZXT2NKWkRLU3J1elhiWGdsZUU5cHFvQ0dBQ2NpeDBMSkpFRnhGcHctbTd5ZFEzTVM1R0stcENmZ3ctM1J4c3AtdENYejZESmNhVS1wbHA1aw?oc=5",
+      "source": "Goa Chronicle",
+      "publishedAt": "2026-12-28T06:14:55+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Amid Cybersecurity Threats To Indian Lenders, Axis Bank Reports Security Related Event - Outlook India",
+      "summary": "Amid Cybersecurity Threats To Indian Lenders, Axis Bank Reports Security Related Event Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0hNVEUwY0JOZU4tcVVCQnh2c2JONFVNY0N5Q3dkOFdER08zcEpDc3B2Zzc2NEU1ZWwtVFBQUUoxOXBLaGduM3U0MXJ0ZGs4akN5Q29zVndyM0EtdDBFTkJBaklhbmcwRVo1NnpiS1I0V2NFOEFOX1JZMjUwdE5zUzBrWUhTcUNBSHl2VjhMY0tHWG1ESDU0cXNDZV92WXlIMU9OMGVLMVdNNmIzZFp1ZHE3OEJwaXRXQ0HSAccBQVVfeXFMUGNBQnN6ZE5XU0JIQ1kyY0QwR2JjSDYxQzliRWFIZm5RdHFuZWRGbV9oV0ZhR0Y2RHJMMEVqNW5oOVE0cjBMVzl0aGE3MTFkNmJKYjd5OEkxRm9WeGo0bko1cFFxazhlSWdYTzBWTzhOWTdsT0xTRW5LTVFmWDI1aGp0cFhjclZrX193ckU4YkI3dkR5cF90VTA5bDZtanoySHF2SnNtcXJQcEdvaUxXNTNtcy1HWFNEWUhlVUdOb0R3aDJJVkFPcw?oc=5",
+      "source": "Outlook India",
+      "publishedAt": "2026-12-28T06:05:40+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 - Fortune India",
+      "summary": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
+      "source": "Fortune India",
+      "publishedAt": "2026-12-28T06:05:33+00:00",
+      "country": "India",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? - Firstpost",
+      "summary": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFk5b3RVVHduT25WZFJSRlh4cDhCWnlURXVOOGdsVVB1U0ZIT1YwbDVYSmo0V1dFZFhXYlVwNkFYOWVSdU5va2JnMUozUlB4RG91U2dvMEhDY2xSeWg1RVhhYXBBX0NMSmc1RGpuTjc2NG9FbWZVS2g4cW9qTERmOVU1YmE0aHFaT20tS2ZETXBoSm94VlNhV0NJNXh2NmRzOF9fdVBzOHQ3M1VYNVJaYkpEQmxBVl9RQkZTQnIxT29qaG1QSEdqWkZEdkIxZ3REb2UyM3hPR2dDcGkxNlHSAeMBQVVfeXFMT1FUTHhqWUlHQ3M3MmE5MC16cEh6dnZIdlRNNE5VazBETG1nQ3c1Z2V1NDZ3cXBqdlRKTmRCSlJReTBObEl5SlhTLWEyblFfdXFadzhkd1JUaDc3MjJxb18wNFpHZzFOQXBjaGhObnJrUDE2czl0Ulp5ckVtNXk4RnpoZ0ZrZXBzZ0M4anV1WmI2MnloU3RzWTlza1lVV3Q0czdsMEt1eGRYazRKaHFpZzlnSGdnbGplTGJTZHRxQWtHSUxhYWlsZ0lNSlZYX2VlVDRiY1FEYnJjNnNpbmlhZHc2Vjg?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-28T05:59:10+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank, Saraswat Bank report cyber incidents as India’s banking sector faces fresh security test - Fortune India",
+      "summary": "Axis Bank, Saraswat Bank report cyber incidents as India’s banking sector faces fresh security test Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLTMxZWdGTURCM1h0YldzVnVZa1BJZlhzajd4dWU1OHpHT1d1ZkpGRkVqYzVoSTFqTFZUYlg1YmtWaEUwZ0N2QnVoSTBYaUNCQnlOcTZSdVc3Q2hOUnhaaWMtXzJVdFhmc1ZVbkJlWFlpRVFVT1FYVmVsMUcwNjZiUEpYYTRoUElnc1VSWloxdlpnNW10M2tuWXE4SDg0by15ZGRSM2lCZXNxdE5XcVEzVE1mQlNaUzJQbTllMk14ZWJucUVPalNrTlZOTzBiQlNaQk9fNGc0OHNRSjNnS3hWVVlpQlU2X1RYR0VzU2hTRdIB_AFBVV95cUxQYjB2cFdGME1rU1pDVFdfbXlnTGpWTXhaa1lvQWM4N3NHWjRjeE5wbkt1ZTJTUV9PN3pPYkhkRFB3NmVrMGYzajRnNnJxMkl3czVwMUZEVlc4bU1fODFHSWQ4RWo2WHI1YlBRNlZlNXNXUGc0ZzUwOFRwbjVMUUEzY2I2MElKYXEyd0F3WjBJUEJBbFVTcWJmT0Y5ZlJjNW1IcHdWTTR2SXRxdDl3d3N4dVFrUmF1c0FBN3g5M2NaTlRNQUVPelVNR1FjaVRCRC05cm9Ob05BMmxCSWhSVTh3Z0VKLVBvYzNrQTBDSENhQ2JPcW9QR1BhVWpvVjA?oc=5",
+      "source": "Fortune India",
+      "publishedAt": "2026-12-28T05:02:47+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Banking Breaches and AI Attacks Expose India’s Digital Vulnerabilities - The 420.in",
+      "summary": "Banking Breaches and AI Attacks Expose India’s Digital Vulnerabilities The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yVFJFTlM4MVVjNXNUcjMtSXhGMEU5aEx2c1R4QV9rTWQ3WGJhNzZ0SEtGdzlzMVEtLWtQbVF3U240bnBjWmNreXJDSlpkWVBGM2x2M3RfQjRGcXVJMk1GblVWSQ?oc=5",
+      "source": "The 420.in",
+      "publishedAt": "2026-12-28T04:22:02+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "AI-driven cyberattacks hit Indian banks; Axis Bank, Saraswat Co-operative report fresh threats - The Indian Express",
+      "summary": "AI-driven cyberattacks hit Indian banks; Axis Bank, Saraswat Co-operative report fresh threats The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYzJPcXZOT0hsWDA3WnV3TVZKSWpYTVZTM1RMalRGVUo4NU4wN012dmF6bXZKOGJWR3lZdjFpR0w4cDhYZ0Rhdm45elloczlHOGduRFhHUWxWTnFRLWdra1pNOFctb1FIT092dVNDQ2lMcFJBTjFWY3lzQkU3UXFrWjVmTkhrdGhVTWhqcllhN0JOcjJqWWhVQzI3aEFmbjlkcHhyaTJkUUMtV21XMVVtNmp0b2VYOC1PV0VnVjVjX200cUNYTTZtRDRwRmlKbDAxdGFfeG5CcG1Yd9IB4AFBVV95cUxNZ2wxVXU2blZ4WHljNTJ4bm84WVZnLWVTRWktb0dnR1F3eEVrOGVwX3hJbFkzb2t5WjlFdGF3RTd3Nm5xbTlGdkJVREdoMk1xeHF6LVFGeFFTeTJ2THRlNEUyMllCVFV6TUxvYUlpRW5vVzExNHFfYWVaUms4amRET2pWT3VIeDdKelJIMXJIU2NYRVZabEVaSzJXeFBFaHJhLVVuVklkTlIzMlRQeGI4M2NQeU8wZGFEQmpfOUJ0MmdXelZEOXlpTUMyNS16QUp1VjdxSmxiZ25OblVkczMyWQ?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-28T03:44:56+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages - Business Standard",
+      "summary": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVFFpUGszR1NGRkhkZlg0aEd0cWF2cFJvX2tFMDU5eDNNVUNZMkRxVEx6NU9OcU54NXRqV241TVBScEJHY00tT0dHSkp0S0s0TUZWVjdXZ0tvUl8xV1M3Q2VCNXE4WEo4Y3libFFfUFBTZWx3aGdlUVYxYjJ4WE5henY4Z2tlcVFBcUdqT1BmcnBHS0k1M3dNMnJtaGVyZGd3RnF0dllfZTlnNFFKRUluSGpSZDlja2pLa2U0aEdQbkM5UXp3NjhHbXBodnNGY1nSAdQBQVVfeXFMT3VoWXFFWkhqMXhnRExNMHdITDlVbkVxSjF6aHhpZ2RyOGhiS3l4RnhySGgwTENFSUVHUDhWZnJjQWsyNVN0cnJuUE5NRlhPbDBmZGdMZC1LampkQkR1UXlkaENmeWcyaVhlYVk1R1JkUkdia2ZoZjBycWliRkVRR1Z1aVpaV00xR25LV0ZxaUtFaXpzc3JuLXVTYzhBVXlkalpxOHpPTVNRa2ZtelVEMkhqbmgxNzhMV1ZIS21EQjUtMkZhb1FoQ1U5LVRnWHgxWmtna0w?oc=5",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-28T03:06:35+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank reports cybersecurity incident, says operations not affected - Goa Chronicle",
+      "summary": "Axis Bank reports cybersecurity incident, says operations not affected Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzI1dGYxNmNBMGVjRllLY0QtZXAyLWdWVWRoWjFWbGRUR2Z3aEVJZHVYcWJRakNuYjYyYzVRT2w0eWJEdUVqRnUtaVhKaHpWV0U3MmNzQ1ZZRl9JYTB2Q2hIdk54djI0WmVVTmhsOU4wa01naUFxa09kNFBRc3gtQUFoR3E4SjJxaHYtZGdRLWpjc1JHRzRMNmdpZw?oc=5",
+      "source": "Goa Chronicle",
+      "publishedAt": "2026-12-28T02:13:33+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected - CyberSecurityNews",
+      "summary": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CM01HMXUzSEZjVWM2SlJMMXkzVUFlMnhqenBzU1VtYXdoOTBVbTU1RGpRUkVTZ1U3cWt1cV9UV0VsV1JLTmVJdHVwOHhyclVxUVNGaTA4UjVNcjd4NWZMRGZMaE9iWkZfckpyZGtYNUPSAXZBVV95cUxNUWtzRGFjWk44aVU0ZWtwMUVZN1k5MWNiWmx6OC12TzF6UlItZndWbm9RemhmVHVJZ0JZMWU1bDhkZXRWSzYycWFyNnJ2MUNUZFdjNHRkd0VaQ3ZjNVFaSWFPMkV0VGNKYXdPSWZudjRvVVI4SzJn?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-12-28T02:11:52+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyberattacks: What's Going On? - NDTV",
+      "summary": "SBI, Axis, Bank Of India Among Banks Hit By Cyberattacks: What's Going On? NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
+      "source": "NDTV",
+      "publishedAt": "2026-12-28T01:25:31+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders - Livemint",
+      "summary": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRGNOU3V5d3VXLVJhbm9EbC1OWFRDSEQ3cnl3ZnBYOW0tQmJpaEZkMlNxMUEyTGVvMXVDUUQxUEN0bmd4SV91cWFDd0VVVU1NdUFydFlBUkVkOXRicTNCbmdDWWVMcUVvU0ZicnBwS0FLTnY0VVR4Wk5JcGh3cDdsNFA0WFU5UjdYenhHd3JvXzhVaFhNYnVMN0ItUmlfb3NoaUx5OXZaUnZVaE1MWXBvS3NVaGRnTVhUSXZpb2JiYlB0c08xbzRIRW5BUGpDOXp0T2duVmZvZ09OU0duVTZ2MzR6eXRyT2pONkdQZDlwWHFOU1poNXphNE9qSGRhN25vOWp1U9IBigJBVV95cUxQSWJKUFpDa2tLX2ZMbTgtQjVaRTVDYTdNcVJGSjFSWXZDenlWRHQ2QmVrQ2lIeFBRSWh2MklkMGcyLVcwT1J1NlUzVEctX2ZOU2FRVUR2VjVMTnhyYmJhTVZlUV9QajFsSnVCdWZCUjA2Q1VDMlpaa05WcUM0bjBrU3dyTG02YVVTRGQ2WFBvZEdCOFNRYlhoYjFvVGxDWkZLYnFXNjVfWVhMbXVyX1RwZi1tVEpucm80T0FEcGROckFhajEzVGtJbG9KS1ZCNk13eGdDdzZ4TWZVUmNjT25LcnVVdVNqUlEtbDBySjRmamVXSVpZRWVPZ1Z2ajhZZFp4b1IwNjlfa0o1UQ?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-28T01:16:29+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 2026 - NDTV Profit",
+      "summary": "10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 2026 NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM05sUmhaOGIwLTdUV08xV0d5aHE4bXBBU0JTeU5kLWtZZ0NLTGpGQXZLSExHc1pMOUxXQVBzN3YwQUV3YjZZSjJwYnpzV2VaZEF4a2dUdWphMFVZb2VpSVVSUWFwWnpnbk9vaXE1Y09qSHI2VVVCY2g5U0l3U1MwWlZLcDRMSjM4bVNDQUJOWUdMbXgxTllDS0JmT0k2SmJSd3lZbUtYNmhYRkhTdk8yOTBpLVNuNGpwVXhDTURicl9LWWZhUEZJV1IyRlVQRnVzYWZR?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-27T12:39:32+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cyberattacks, AI threats and deepfakes: How India's digital defences were tested in 2026 - The Times of India",
+      "summary": "Cyberattacks, AI threats and deepfakes: How India's digital defences were tested in 2026 The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTUZKX1JMdlZOQ3RWSDNhdU5JbWVGVnJQbVVZcmxJZkJHOEQ5WDlzQXVRZkg4LXNxMFJYbm80YlUtbWhIcTdfeGxqWDNGb1ZBQWRVVk9ZVmNQQXY3WEowOF95bnU4cXEtWGwzSFNTNEtYTlNNLXhZeVlIWFBiLVRNa1k2R2Q0dk82YVVvcTJJc1dPb3UzUWZ3TkZIMVhTRHp0SlFhVXJqVDNCVUVjQngxZnhQVkl4UGhsYm5qNjlMNzB3T3FXd09sRWIzZ2IyaWR5MlgxWFVjQzdLdl9OazZLbklKRzF5Nk5qdUd5UXV4YlZmUjJESVI0cFlrUDg4MThF0gGGAkFVX3lxTE02MjEycjU0SXhsYlVBNW40ZWpmUVNILVFqZEQxc21WaUlwNk1NOUI2YU95QnA2dHRtMlIzdTZuT3RVd3Q0TlVIZGJ4aVlITl85WXc2blZlNjZRS1ZtbV9sMlFrbGtMZDBYWnpHcmp0MWpPQjI5aHdlNzQtZHFWeFFvR3VVMTBfcDlrNzNtMlpzQUM5Nl9wQnZIV0hiYUFHQ0lwc1J4bG1yR0V4OVFyLS1iYW1PM3BvZmpsU2hGVU05ejhFVFozRmFHeHlPNlpud29BVVlETFBpVC1hMTlSU3ZJZzI1VnkzMG1Ha1FsN281T21mdGt3d2F0Q2ZobGduQW82dGxkNXc?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-27T10:57:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cyberattacks Target Indian Banks: What Happened To SBI, BoI And 6 Others, And Is Your Money Safe? - Mashable India",
+      "summary": "Cyberattacks Target Indian Banks: What Happened To SBI, BoI And 6 Others, And Is Your Money Safe? Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRFk1dElSVDRyX3lTeWxfMzVUZFZmcFk5MTRnMVVTNUJiVGFtS2VOSkRNSUdHYnlGTG9TRXN6RDBtRUYwbmRqOVo3amc3bURqbkpEczhVNUtfSUY4enVFRjR2SGs0UHlCQUFyekhVMFdzNXN0S0xVX0tCZzhNOVBWa25VMXh6X2hfTjJTcU9VYmVZUk4tampGWVAxVFN2aWs1aVd6emVwLTVSMXB1UG1Henc5SEhSSzZvbTFSRlJQaUVydV84al82Mw?oc=5",
+      "source": "Mashable India",
+      "publishedAt": "2026-12-27T08:08:26+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Credit Rating Agencies Put Indian Banks' Cybersecurity Under Closer Watch - Industry Odisha",
+      "summary": "Credit Rating Agencies Put Indian Banks' Cybersecurity Under Closer Watch Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0VKTmlMVzlqb1Jtak16eFBCOWZJaWZJTmR6VExWOEQ0UDRVVWR5QTZkdl94OV9GekJnZ2lHZDJxb2FYaWtyUlBqZ0Rwc2hOeUQ1M0kycE5UVUtkN3lnQ3VBUjRQNlYzZjFiV2U3M3BGSVJaYWFsc2Vpd3RWX1VURWJ0REkzbm9ZVEV3VWoxMHh2dUM1SlNNNHhqdGVoVUFYQmExRFRLOGlKUWtmcEJFVlFqaDg?oc=5",
+      "source": "Industry Odisha",
+      "publishedAt": "2026-12-27T08:00:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "India Battles Rising Cyber Threats As AI Accelerates Attacks - Rediff.com",
+      "summary": "India Battles Rising Cyber Threats As AI Accelerates Attacks Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejNraWNINWVDRWVFbGdzRllCNjl3M1RVTWlrUWtWaXRvOGU1M09nM296Mlo2VTVMYnRXUWtIZjZHT2hBaWJlV1RLZTF4Tm0xQklPWHJUaVc3MFpkSHBJckM2eVpyeFE0aEw2TExScUVhZGFLdkJac0RvNkEtTzNwdU1KcWFJX254dlF1b3FHUExoMUVibVZyR3Z2UzUyd2dGTlA1WWppUlhLZDBleFJDYmxR0gG0AUFVX3lxTE5QOWhRM0JjVVR3ZTNmaWlnSDNSVE5HNEFFLXZmXzVLUHlPWjlYWkZDMGVleWxJVEFXM3ZKSEZwQ0pMQ2xBYzBlTzlwRzQ2QU1zYmVMUm5VSGY4MEtXcGduMXNTakVsM2U0NnpwRTlfSmFEY2xwVTlNemRSVm13ZHZmVzlIMlg0bWdTNjd4S3k2dW1vRUpQODR4X3hRcUVZNE9OTy02QmROYTNhMWlmNjZHS1dBWg?oc=5",
+      "source": "Rediff.com",
+      "publishedAt": "2026-12-27T07:46:08+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts - bfsi.economictimes.indiatimes.com",
+      "summary": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-26T08:00:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "From SBI to Bank of Baroda, Cyber Incidents Raise Banking Security Concerns - The 420.in",
+      "summary": "From SBI to Bank of Baroda, Cyber Incidents Raise Banking Security Concerns The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LUG9uWVVaaVVIbXhBRmlrUzlNNzlFYW95ODE1YXYwTVJEVlRlNUNVdGQwcUVhVDNnWGQ4T29GOHI3LVZEZE94dWp2VERYYm1tMmRYU3JnVkd1cTFBWUt0TVNn?oc=5",
+      "source": "The 420.in",
+      "publishedAt": "2026-12-26T06:48:32+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Cyberattack Warning: 4 Steps To Protect Your Bank Account And Personal Data - NDTV",
+      "summary": "Cyberattack Warning: 4 Steps To Protect Your Bank Account And Personal Data NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTURFckpGamx5SDJFSFZWWHVfYWVOT084Y2hHaWdlYTdWTXczZlpRa0VoOWJIU2ZHU3prdW5YOWhFYmU3d1hDbkgxemNQZVlyZnVQQjF4TWlMdXcyUXJ2SkxIZ1ZDYzVLLWd0dmFzTXQ1U0YwTk9XRGhPWE41WFZDTzY0MldLa1FSMWx6YWpnZzFfLW9KWVBEWnRiTjYyY2VJdVFQZHFITzEtZWo3dFduWmpUeTRDQ3hnRlQw0gHDAUFVX3lxTE5pQk96d0NoSmVPalhRUVRyd2tvN3MwQ1FWUU5ya3dlR2RFY0ZpSDZ1Zm50bnZUVkdYMW91a2ZXYUNWM0UtUXlXNktTVHduTENSUEdDVFQ1SHJGMk56bkczME1BdHhocjJlZkJzZ2hsbFM4NXNDSTdpd05EZmpwdEM0ME5pQl9PRjFielpTaFJRd041ZnlTMDJsZndfUGF1S2o5TEN5MEg1THZPNGpndWdnLUFNVmZhbUZ0OXA0QnpoSkJBNA?oc=5",
+      "source": "NDTV",
+      "publishedAt": "2026-12-26T03:33:48+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident - Cyber Press",
+      "summary": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident Cyber Press",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16WndSZXJhZ2VKS1hVbVJUMGxLSVJnNF9RSHdMS2V1cy11dEpIMldVLXNMQVFFVWFsWFVEN1dDc1VvMXQxYURpV3BjMGhnY21RQnJpUDJTQ0pZRUdkOVJLVkZIN09rcmVjSmFEUzZRbVJWWFFXSk1rb3RHSdIBe0FVX3lxTE16WndSZXJhZ2VKS1hVbVJUMGxLSVJnNF9RSHdMS2V1cy11dEpIMldVLXNMQVFFVWFsWFVEN1dDc1VvMXQxYURpV3BjMGhnY21RQnJpUDJTQ0pZRUdkOVJLVkZIN09rcmVjSmFEUzZRbVJWWFFXSk1rb3RHSQ?oc=5",
+      "source": "Cyber Press",
+      "publishedAt": "2026-12-25T13:00:05+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday - Livemint",
+      "summary": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ002bmE0c1lSWUFlZXUtS0FYU2FtNEs5WmVmQ0loSHlNMk44d1dIS0ZrSFIxb3NCTVE2VWNRSm9OWDNJaVVKenZIMm5WTXpCT1otWXpObWljZTFqdnpoYUtEd0IwaVRZYmY4ZzJROU9SR3BJTzNXT25BX2tFOUZvbENTLXVDVm16QWFxYWpPM3IxZzhQWklwUDhoQ1BGSVM2SzhXZ3RFWktxby00Yjd0YjFqMlhoSzN5aXF5RE11RFQ3d2tpYXlmYl9kQkl3V2hpYUdCeVFuM2E2X1RWejBWWjBjMlZtUVJ3Y2o4bng3TUxBZVJmV2tKMW5mZHAxbC1HR29jcVprd2dOZ0JWTjFYVGpR0gGXAkFVX3lxTE9ZamY0cXN3bWpSSjYtWVlXWmFXQW92di1IcDNtVGhJUmUtQ0lDYVRCZWt5R25rWlBNOHpQd1prSGotYWoxUVdxUmc5allWNFBZRGlFU2RONF9rV2pRQTFHR2c2VTNHb3E4NmJkZHFrYWRCM0FwalZicDNjRll6NTFZNEVmNjZDdmtnWTdwMC1IYlppaDY1emRkVzZFTldBTlJOWklqbTVoWkpDTnhHZmNhdGdYeFBkSVZFVURFQl82S1c2Zk52SzRKd0YtVlZNMzB2WjRHYjZYdEtRVnJLSXFCdWtrOFN0UHRYdGI0djZId09uZF9QOEpkamUzYXc1cC1Ha0VxRlFyRVZjUjJuZzJpd0g3Z0VINA?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-25T12:20:42+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe - Livemint",
+      "summary": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa1IzQW05blVwRFJ6Q0lMQUNLVFRMZW40R2Zic1U4LUl2cEFScVBlRTVjRUxlX2Z6SjEwUDI5d1Y4LTlRRTN5Wk5BSFgwZFVIODdLeFlYdl9xRUh0OFU5QUxzZEg0MDBramZXRjgzSmRfRUwyQ3JhWGNwcG5hVGY0TDBlZk5ZVVhsZWM4c1c0RXVpMEVTZHg5VmFHY2VPeUlyLTN3c1c1RUZtNEZCc2l1am1mbmt5VGw1N20tbF9Ock1kYVFqZXlGdWFoYW5qVXhxYW1sSnFfb3U4MHc3WHJEODRMNmNuWjYyNi1lMzBuZ05WNW1SOWV4UjlxaGlETzNSOVctYmRLak1yRnhFN09V0gGUAkFVX3lxTFBlZVhCczg3U0VaNzJ3Ym1jeHR0c084UGVWMUlWTjMzV1VLMWVBYkJ0QVdkTE5SSWRhd0M1eHoyWTJsVnFLQnNXdmRXV0paUVN4TzNkTW9aNUZQY3JHY0xJMjVaUlBMRzU5RTQ1WGxCSldVZFc1aW9KZlMxN0dZUXg4SXE3VFRPbUEtWmM1WGM4blk5Ym9vVGlzWi1kV0lkVDg5UEk2WVZUUnZmeXFBWjdpRDRrRFZJLWhJSGZ2aDVXYWU3akFaREFwaTNoRVVqOEhRZ1hITXgwS2l5WXREZmxjNzRENmFLemNjYUJhR3Vnck1OSUtuZXFhRmRJWkFxWnJDSUFtcGNkblFRZVV0bmZDczJiZA?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-25T09:10:55+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bank Of Baroda Data Leak: Hacker Claims 5TB Of Customer Data Stolen, What Does It Include? - ABP Live English",
+      "summary": "Bank Of Baroda Data Leak: Hacker Claims 5TB Of Customer Data Stolen, What Does It Include? ABP Live English",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEJDRXpkOFgyUjhGblZtcWRoNEVOSXQ3M3N3OWRmc3daQlJhVmdISTc0emowVldvNk1FN3R2WFJleUJTbTFNczhEMHFwUUxqRFUyWTdjYTY1UU1UdkNNZ0R2QmhfdkJZRG90V1hvc3BKemJDT0RNM0Vsc19tdUY3UWZMYjM5MDVBdndSN0VVT2FaN3VVdU9jbUMtNnI4cDNwQ2xVbFQ0RVDSAa4BQVVfeXFMTWpPOUFfNUZleXRPcDkxeE5oam0zWk5sVldGMkpjeGNjSTlJUmctUDBZT3dpZ1V5UzdsNFJKT2N3bmlnc0lRZElFOFp1RDZGbVY2WVdQZWE1TTdoNHZOcXpEV0VEVThXMGJ1RVMwOTRod1VTRk5LZkxDTWRCSl93cFE5Zko4aEp3Z3BTNC1HVS1zT2t2SDA4czl5QnlsdWlSaG5IS1J0b3YwZXZKdi1B?oc=5",
+      "source": "ABP Live English",
+      "publishedAt": "2026-12-25T07:44:59+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
+      "summary": "Bank of India Halts Fund Transfers After Suspected Data Breach Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-25T03:43:00+00:00",
+      "country": "India",
+      "severity": "high",
+      "verification": "unverified"
+    },
+    {
+      "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 - Moneycontrol.com",
+      "summary": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
+      "source": "Moneycontrol.com",
+      "publishedAt": "2026-12-24T06:48:46+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "From factories to banks, AI fuels a wave of cyberattacks on India Inc in 2026 - Moneycontrol.com",
+      "summary": "From factories to banks, AI fuels a wave of cyberattacks on India Inc in 2026 Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZTIxdmRKQlZIbnkxM0dCcE1vZ0xyX3M1Y2RmaEpxTE1LTDdCakFVV25UVjM5bkNKVVoxWTJxTm1nZklxc2tfSFJnRjBySzV6Y0x3aFpXRXk0VHMwenlBcEx1cEN0M2M0TWFFSlVsQjAzRXJnNnNnTjVIejJLb1U4RHRpbm9wTUxUTTdhUngxVzBPUWVXaXVFZGVpZEhpeFBOSXFGOWdpWThZNDdfVnVKSVlXTURBQllYUXFkclg3SkxCRDFScHMwLW5YRnVVcHVBTS1PODQ5bzdmZjB6cFNPQnJqdU9jUjhOekpNdtIB8gFBVV95cUxNdlM1UUppTE44cmx1NjVYWk1fWTN4QVR4NjVVaVRvOWplMk02bFZZVk1rQkhUNGpLdkc0SjRwSTNYYktzaFBTdGtuRU5DMmxHLXU3NnNPOERQa1NXZFU1ZjFoMFZnYmFSc3NTMjlUeUJCcG5qUm14TVJFcVZ2bFBfS1JMcUQyODdJVHR2UlpZSlBuT2xJUVliX29kZkRteHpnZkV2TEZfS3FCZXpIYlh6NzJ5dGt6ajJZektvU2dnVk0xR01GYy1aUVJvMUVIZFJqZXNqbEhIc1pxSTN5YXdqcW5FVTRSVHhzbkMxYWdzTUNFUQ?oc=5",
+      "source": "Moneycontrol.com",
+      "publishedAt": "2026-12-24T02:48:22+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness - Business Standard",
+      "summary": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWVabTh0T0RBNDV0MVRhc1dhVWtJMTQ1ejdxTXNUbkZoRUNuakp3VmhMdXRhbjA0MENOTjdFeGhqdDViUGszSG5HVmJ4Y2hmVzgtV1FNY1k5NXktbVhXM0NjREFCVU9WdFlHNVJ2ODlMdEtmWXNvaVFpb3YzMEZhbTczRkNzZ2lMN0RUY0RUTjA4TjJjUjBQT2RXckVUY2JaUExuZzVuQl9jNVlXRUtGVGEycUU3QjgxUFNtVlVrUnNJSkE1ZmkxQnRscDVNOGtyUnREZjl0OULSAd4BQVVfeXFMUDBFdnlDU2dFbFQ0NDVXeHg5VEVnb2VOTkFDSUFjRGhtNS1mYm11bDh1eGQxazhSb1VoUy03MU4wMExqRXJ4SXpERy1KcEMzb3VLVmtJRjN0UGFTVmtQcnE0ZWI0N0FSUWtxNWZra2pDREsxbDRLVktTdHVielRmcXJDSjNnWW1YUnMzSWlCZ21JU1ZQSVg2UGFNZ3V4RklMa2dMclAxTURUMXFYbi1yalFQLVhqRHR0MXJzQ2Nkd2J5alhnWjFYYWlGUlhjd296ZHllMjlzYkZ3Rm9oY19n?oc=5",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-23T14:05:52+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    },
+    {
+      "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
+      "summary": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) cyfirma",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5",
+      "source": "cyfirma",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "country": "India",
+      "severity": "medium",
+      "verification": "unverified"
+    }
+  ],
+  "alerts": [
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T15:17:26+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Ita",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source": "The Record",
+      "publishedAt": "2026-12-31T14:37:00+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "under-investigation"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "source": "SecurityWeek",
+      "publishedAt": "2026-12-31T10:47:21+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T08:48:35+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T15:18:58+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T15:07:26+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "publishedAt": "2026-12-30T08:22:42+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities ",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T05:18:45+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "After Apple And Microsoft, Govt Now Issues Critical Security Warning For Adobe Users In India - Times Now",
+      "summary": "After Apple And Microsoft, Govt Now Issues Critical Security Warning For Adobe Users In India Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTldlNnoyOUtTbmNrSE9PcGhnRVlFbGdmYktadkI0VVFzQkNtRUpJWjRjMzN5U2NwekstSEtEZGY5RHJMLTVjLTgyM24ycUgyUlkxM3VVeXZnSm9RZ0VKdDlBUllzYmtwMF95d2RsZHJ6MFMyb2dwU2F4TVRiY3NqTjRVM2ctbkhmT3Q4NEJya2QwRGdnS3RpbnRVbnpNVjRFQkF5WWpQYllPc0ZCMHhsYTR1UkVyX1JfVjdyaWNmekxoVFFRaDA4YmhpcndQanlTeW00WnNRNXlUZDM3OHZQTzRfbk9ULUFkaGJsVVEzc9IB9AFBVV95cUxNemdtR09HOVptVUhOeHFITW9iZWtFbUFyWUtXemotVHk1bG9HQ2lyWU5mcjFLaXFSOFJza19nWDNIV0dUOGhVTkY2dzNFckpjM3BDWlVyZG9nWFpweWdzMDd3WHduNmFWa1BmSlFsSGh3WElrQ3V5eWJySEZCakt5ZEdpR2dpMXdQOVA5cnJQYTJKNTdsdy0zdndmSTNTdUR0aFI1VHpDY2U0dUsxZlNSZW01M3lfNmlkeGRxa2lOTnFnMTVzQWFGbERGS3RBNlR1d29BN3FSODMwVkc4Y3JORXF3ZG1xQUF0Yzh4cGVQWUJ6NEg3?oc=5",
+      "source": "Times Now",
+      "publishedAt": "2026-12-30T04:20:33+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T20:36:45+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T19:17:32+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identif",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:31:15+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerabilit",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T04:18:04+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versio",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:36:54+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 - Fortune India",
+      "summary": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
+      "source": "Fortune India",
+      "publishedAt": "2026-12-28T06:05:33+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first ",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T05:46:55+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T04:16:20+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T15:53:47+00:00",
+      "country": "Critical",
+      "severity": "critical",
+      "verification": "unverified"
+    }
+  ]
+}

@@ -38,6 +38,24 @@ type Country = {
   url: string;
 };
 type DemoEvent = { signal: string; zone: string };
+type CyberNewsItem = {
+  title: string;
+  summary?: string;
+  url: string;
+  source: string;
+  publishedAt?: string;
+  country?: string;
+  severity?: string;
+  verification?: string;
+};
+type CyberNewsData = {
+  generatedAt?: string;
+  global?: CyberNewsItem[];
+  india?: CyberNewsItem[];
+  alerts?: CyberNewsItem[];
+  sourceStatus?: Array<{source: string; status: string; items?: number}>;
+};
+
 
 const demoEvents: DemoEvent[] = [
   { signal: 'Network scan pattern', zone: 'Sample zone A' },
@@ -132,6 +150,7 @@ const state = {
   loading: false,
   radar: null as RadarStats | null,
   feedEvents: [] as FeedEvent[],
+  cyberNews: null as CyberNewsData | null,
   mapChecked: null as Date | null,
   mapError: false,
   watch: readWatch(),
@@ -621,6 +640,135 @@ function countryRows(): string {
     )
     .join('');
 }
+
+function renderCyberNews(items: CyberNewsItem[] | undefined, emptyMessage: string): string {
+  if (!items?.length) {
+    return `<div class="nw-news-list"><p class="nw-brief-empty">${esc(emptyMessage)}</p></div>`;
+  }
+  return `<div class="nw-news-list">` + items.map(item => {
+    const date = item.publishedAt
+      ? new Date(item.publishedAt).toLocaleDateString()
+      : 'Date unavailable';
+    const status = item.verification || 'unverified';
+    const severity = item.severity || 'medium';
+    return `<article class="nw-news-card">
+      <div class="nw-news-meta">
+        <span class="nw-news-source-name">${esc(item.source)}</span>
+        <span>${esc(date)}</span>
+      </div>
+      <h4>${esc(item.title)}</h4>
+      ${item.summary ? `<p>${esc(item.summary)}</p>` : ''}
+      <div class="nw-news-tags">
+        <span class="nw-news-severity ${esc(severity)}">${esc(severity.toUpperCase())}</span>
+        <span class="nw-news-verification ${esc(status)}">${esc(status.replaceAll('-', ' ').toUpperCase())}</span>
+      </div>
+      <a class="nw-brief-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Read Full Story ↗</a>
+    </article>`;
+  }).join('') + `</div>`;
+}
+function briefingMarkup(): string {
+  const latest = [...state.items]
+    .sort((a, b) => b.dateAdded.localeCompare(a.dateAdded))
+    .slice(0, 5);
+
+  const cveCards = latest.length
+    ? latest.map(item => `
+      <article class="nw-brief-card">
+        <div class="nw-brief-card-top"><span class="nw-brief-tag">CISA KEV</span><span class="nw-brief-date">${esc(fmtDate(item.dateAdded))}</span></div>
+        <a class="nw-brief-cve" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">${esc(item.cveID)} ↗</a>
+        <h4>${esc(item.vendorProject)} · ${esc(item.product)}</h4>
+        <p>${esc(item.vulnerabilityName || item.shortDescription || 'See the CISA catalog for vulnerability details.')}</p>
+        <div class="nw-brief-action">Ransomware use: ${esc(item.knownRansomwareCampaignUse || 'Not specified')}</div>
+      </article>`).join('')
+    : '<p class="nw-brief-empty">CISA vulnerability data is loading. Refresh the dashboard shortly.</p>';
+
+  const recentEvents = state.feedEvents
+    .filter(event => event.real === true && event.feedAt &&
+      Date.now() - new Date(event.feedAt).getTime() <= 7 * 86400000 &&
+      Date.now() >= new Date(event.feedAt).getTime())
+    .slice(0, 30);
+
+  const countryCounts = new Map<string, number>();
+  recentEvents.forEach(event => {
+    const name = event.to?.country || event.from?.country;
+    if (name) countryCounts.set(name, (countryCounts.get(name) || 0) + 1);
+  });
+
+  const countryMarkup = countryCounts.size
+    ? [...countryCounts.entries()].sort((a,b) => b[1]-a[1]).slice(0,6)
+      .map(([name,count]) => `<div class="nw-country-row"><span>${esc(name)}</span><strong>${count} <small>reported feed events</small></strong></div>`).join('')
+    : '<p class="nw-brief-empty">No verified country-attributed events are available in the current feed window. This does not mean there are no attacks.</p>';
+
+  const sources = [
+    ['CISA Alerts','https://www.cisa.gov/news-events/cybersecurity-advisories','US cybersecurity advisories'],
+    ['CERT-In','https://www.cert-in.org.in/','India security advisories'],
+    ['NCSC UK','https://www.ncsc.gov.uk/section/keep-up-to-date/all-updates','UK security updates'],
+    ['Australian Cyber Security Centre','https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories','Australia alerts and advisories'],
+    ['BleepingComputer','https://www.bleepingcomputer.com/','Cyber incident reporting']
+  ];
+
+  const checklist = [
+    'Check CISA KEV for vulnerabilities affecting your software.',
+    'Install vendor security updates for internet-facing systems.',
+    'Enable MFA for email, administrator and cloud accounts.',
+    'Review unusual sign-ins and privileged account activity.',
+    'Verify offline or protected backups and test restoration.'
+  ];
+
+  return `<section class="section nw-briefing" id="daily-briefing">
+    <div class="section-head"><div>
+      <div class="section-kicker">DAILY SECURITY INTELLIGENCE</div>
+      <h2 class="section-title">Today's Cyber Threat Briefing</h2>
+      <p class="section-sub">Incident reporting, exploited vulnerabilities and practical defensive guidance.</p>
+    </div><span class="period-chip">SOURCE-AWARE BRIEFING</span></div>
+
+    <div class="nw-brief-grid">
+      <article class="panel nw-brief-panel nw-brief-wide">
+        <div class="panel-top"><div><div class="panel-title">Important World Cyber Attacks</div><div class="panel-meta">Latest reports from tracked cybersecurity publishers</div></div><span class="period-chip">${state.cyberNews ? 'NEWS FEED' : 'LOADING'}</span></div>
+        <div class="nw-news-columns">
+          <section class="nw-news-group">
+            <h3>🌐 Global Cyber News <span>TOP 5</span></h3>
+            ${renderCyberNews(state.cyberNews?.global, 'No global cyber reports are available in the latest feed snapshot.')}
+          </section>
+          <section class="nw-news-group">
+            <h3>🇮🇳 India Cyber News <span>INDIA</span></h3>
+            ${renderCyberNews(state.cyberNews?.india, 'No India-related reports were found in the latest feed snapshot.')}
+          </section>
+          <section class="nw-news-group">
+            <h3>🚨 Critical Alerts <span>ALL SOURCES</span></h3>
+            ${renderCyberNews(state.cyberNews?.alerts, 'No critical-severity news is available in the latest feed snapshot.')}
+          </section>
+        </div>
+        <p class="nw-brief-note">News is collected from publisher RSS feeds. Verification describes the available source evidence, not guaranteed attribution. Always open the original source before acting.</p>
+        <p class="nw-brief-note">Last feed update: ${state.cyberNews?.generatedAt ? esc(new Date(state.cyberNews.generatedAt).toLocaleString()) : 'Not available'}</p>
+      </article>
+
+      <article class="panel nw-brief-panel">
+        <div class="panel-top"><div><div class="panel-title">Newly exploited CVEs</div><div class="panel-meta">Latest five entries from the loaded CISA KEV catalog</div></div><span class="period-chip">${state.items.length ? 'CISA DATA' : 'LOADING'}</span></div>
+        <div class="nw-cve-list">${cveCards}</div>
+        <a class="nw-brief-link" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">Open official CISA KEV catalog ↗</a>
+      </article>
+
+      <article class="panel nw-brief-panel">
+        <div class="panel-top"><div><div class="panel-title">Country-wise cyber activity</div><div class="panel-meta">Country attribution from available real feed events · last 7 days</div></div><span class="period-chip">FEED DATA</span></div>
+        <div class="nw-country-list">${countryMarkup}</div>
+        <p class="nw-brief-note">Feed coverage is incomplete. Event counts are not national attack totals or proof of attack origin.</p>
+      </article>
+
+      <article class="panel nw-brief-panel">
+        <div class="panel-top"><div><div class="panel-title">Critical security advisories</div><div class="panel-meta">Official vendor and government notices</div></div><span class="period-chip">OFFICIAL SOURCES</span></div>
+        <div class="nw-advisory-list">${sources.slice(0,4).map(([name,url,desc]) => `<a href="${url}" target="_blank" rel="noopener noreferrer"><span><strong>${name}</strong><small>${desc}</small></span><b>↗</b></a>`).join('')}</div>
+      </article>
+
+      <article class="panel nw-brief-panel">
+        <div class="panel-top"><div><div class="panel-title">Recommended defensive actions</div><div class="panel-meta">Personal checklist · saved in this browser</div></div><span class="period-chip">DEFEND</span></div>
+        <div class="nw-defense-list">${checklist.map((item,i) => `<label class="nw-defense-item"><input type="checkbox" data-defense="${i}"><span>${item}</span></label>`).join('')}</div>
+        <p class="nw-brief-note">Checklist progress is stored locally on this device.</p>
+      </article>
+    </div>
+  </section>`;
+}
+
 function render(): void {
   const status = state.loading
     ? 'CHECKING SOURCE'
@@ -632,7 +780,7 @@ function render(): void {
   root.innerHTML =
     '<div class="shell"><aside class="sidebar" aria-label="Main navigation">' +
     '<div class="brand"><img class="brand-logo" src="/nightwatch-logo.png" alt="Nightwatch Cyber Intelligence" /></div><div class="nav-label">MONITOR</div>' +
-    '<nav class="nav"><a class="active" href="#overview"><span class="nav-icon">⌂</span><span>Overview</span></a><a href="#demo-telemetry"><span class="nav-icon">◌</span><span>Demo stream</span></a><a href="#activity"><span class="nav-icon">◌</span><span>Global signals</span></a><a href="#vulnerabilities"><span class="nav-icon">⌁</span><span>Exploited CVEs</span></a><a href="#countries"><span class="nav-icon">◎</span><span>Country sources</span></a><a href="#sources"><span class="nav-icon">↗</span><span>Data sources</span></a></nav>' +
+    '<nav class="nav"><a class="active" href="#overview"><span class="nav-icon">⌂</span><span>Overview</span></a><a href="#demo-telemetry"><span class="nav-icon">◌</span><span>Demo stream</span></a><a href="#activity"><span class="nav-icon">◌</span><span>Global signals</span></a><a href="#daily-briefing"><span class="nav-icon">✦</span><span>Daily briefing</span></a><a href="#vulnerabilities"><span class="nav-icon">⌁</span><span>Exploited CVEs</span></a><a href="#countries"><span class="nav-icon">◎</span><span>Country sources</span></a><a href="#sources"><span class="nav-icon">↗</span><span>Data sources</span></a></nav>' +
     '<div class="sidebar-bottom"><div class="local-note"><b>Local watchlist</b><br>Your pinned countries stay in this browser.</div><div class="side-version">PUBLIC INTEL · V1.0</div></div></aside>' +
     '<div class="main"><div class="topbar"><div class="breadcrumb"><span>THREAT DESK</span><span>/</span><strong>GLOBAL OVERVIEW</strong></div><div class="top-controls"><span class="utc-clock" id="utc-clock"></span><span class="status-pill ' +
     (state.error ? 'offline' : '') +
@@ -647,6 +795,7 @@ function render(): void {
     (state.loading ? 'Checking…' : 'Refresh intelligence') +
     '</button><a class="button" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">CISA catalog ↗</a><a class="button" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai%2F" target="_blank" rel="noopener noreferrer">Share dashboard ↗</a></div></section>' +
     radarWidgetMarkup() +
+    briefingMarkup() +
     '<section class="metrics" aria-label="CISA catalog summary"><article class="metric"><div class="metric-head">Known exploited <span class="metric-symbol">◉</span></div><div class="metric-value">' +
     (state.items.length ? countupValueMarkup(state.items.length) : '—') +
     '</div><div class="metric-foot">CISA catalog entries · <span class="good">' +
@@ -764,6 +913,25 @@ function removeBindings(): void {
       });
     });
 }
+function bindBriefingChecklist(): void {
+  const key = 'nightwatch-briefing-checklist';
+  let saved: string[] = [];
+  try {
+    const parsed = JSON.parse(localStorage.getItem(key) || '[]');
+    if (Array.isArray(parsed)) saved = parsed.filter(x => typeof x === 'string');
+  } catch {}
+  document.querySelectorAll<HTMLInputElement>('[data-defense]').forEach(input => {
+    const id = input.dataset.defense || '';
+    input.checked = saved.includes(id);
+    input.addEventListener('change', () => {
+      const current = new Set(saved);
+      if (input.checked) current.add(id);
+      else current.delete(id);
+      saved = [...current];
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch {}
+    });
+  });
+}
 function bindEvents(): void {
   document
     .querySelector<HTMLButtonElement>('#refresh-button')
@@ -823,6 +991,7 @@ function bindEvents(): void {
       removeBindings();
     });
   removeBindings();
+  bindBriefingChecklist();
   document.querySelectorAll<HTMLAnchorElement>('.nav a').forEach(link =>
     link.addEventListener('click', () => {
       document
@@ -865,6 +1034,24 @@ async function loadFeed(showToast = false): Promise<void> {
     if (showToast) toast('CISA snapshot unavailable; data may be stale.');
   } finally { state.loading = false; render(); }
 }
+async function loadCyberNews(): Promise<void> {
+  try {
+    const url = `${import.meta.env.BASE_URL}data/cyber-news.json?v=${Date.now()}`;
+    const response = await fetch(url, {headers: {Accept: 'application/json'}});
+    if (!response.ok) throw new Error(`News snapshot HTTP ${response.status}`);
+    const data = await response.json() as CyberNewsData;
+    state.cyberNews = {
+      ...data,
+      global: Array.isArray(data.global) ? data.global : [],
+      india: Array.isArray(data.india) ? data.india : [],
+      alerts: Array.isArray(data.alerts) ? data.alerts : [],
+    };
+  } catch {
+    state.cyberNews = null;
+  }
+  render();
+}
+
 async function loadMapData(): Promise<void> {
   const base = `${import.meta.env.BASE_URL}data/`;
   try {
@@ -887,8 +1074,10 @@ window.setTimeout(animateRadarNumbers, 250);
 window.setInterval(animateRadarNumbers, 2000);
 void loadFeed();
 void loadMapData();
+void loadCyberNews();
 window.setInterval(() => void loadFeed(), 15 * 60 * 1000);
 window.setInterval(() => void loadMapData(), 15 * 60 * 1000);
+window.setInterval(() => void loadCyberNews(), 15 * 60 * 1000);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') void loadFeed();
 });

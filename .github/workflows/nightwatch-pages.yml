@@ -46,6 +46,8 @@ jobs:
           fetch_json "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" "public/data/cisa-kev.json"
           fetch_json "https://cyberattackmap.net/radar-stats.php?v=3" "public/data/radar-stats.json"
           fetch_json "https://cyberattackmap.net/live-feed" "public/data/live-feed.json"
+      - name: Refresh Cyber News snapshot
+        run: python3 scripts/update_news.py
       - name: Install dependencies
         run: npm ci
       - name: Build website
