@@ -62,6 +62,13 @@ a {
   gap: 11px;
   padding: 0 9px;
 }
+.brand-logo {
+  display: block;
+  width: 190px;
+  height: auto;
+  max-width: 100%;
+}
+
 .brand-mark {
   display: grid;
   place-items: center;
@@ -1878,3 +1885,241 @@ select:focus {
 @media(max-width:760px){.nw-radar-layout{grid-template-columns:1fr}.nw-radar-stage{min-height:250px}}
 @media(max-width:430px){.nw-global-threat-radar{padding:12px}.nw-radar-heading{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.nw-radar-sweep,.nw-threat-dot{animation:none!important}}
+
+/* NIGHTWATCH SIX-COUNTRY ACTIVITY PANEL */
+.nw-six-country {
+  margin: 16px 0 20px;
+  padding: 16px;
+  border: 1px solid rgba(22,139,255,.3);
+  border-radius: 14px;
+  background: linear-gradient(135deg,rgba(9,35,62,.92),rgba(5,17,31,.96));
+}
+.nw-six-country-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:13px;
+}
+.nw-six-country-head h3 {
+  margin:5px 0 0;
+  color:#e7f4ff;
+  font-size:17px;
+}
+.nw-country-count {
+  color:#65c5ff;
+  border:1px solid rgba(65,170,255,.35);
+  border-radius:20px;
+  padding:6px 9px;
+  font:10px monospace;
+}
+.nw-country-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+.nw-country-card {
+  min-width:0;
+  padding:12px;
+  border:1px solid #203e59;
+  border-radius:10px;
+  background:rgba(8,25,43,.9);
+}
+.nw-country-name {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#e7f4ff;
+  font-size:12px;
+}
+.nw-country-name span {font-size:19px}
+.nw-country-name strong {overflow-wrap:anywhere}
+.nw-country-shares {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin-top:12px;
+}
+.nw-country-shares div {
+  display:grid;
+  gap:4px;
+}
+.nw-country-shares small {
+  color:#829db6;
+  font-size:9px;
+  letter-spacing:.6px;
+}
+.nw-country-shares strong {
+  color:#64c5ff;
+  font:700 18px monospace;
+}
+.nw-country-status {
+  display:block;
+  margin-top:10px;
+  color:#8da9c1;
+  font-size:9px;
+  letter-spacing:.4px;
+}
+.nw-country-card.is-recent {
+  border-color:#28b9ff;
+  animation:nw-country-pulse 1.8s ease-in-out infinite;
+}
+.nw-country-card.is-recent .nw-country-status {color:#65d5ff}
+.nw-country-note {
+  margin:12px 0 0;
+  color:#8da5b9;
+  font-size:10px;
+  line-height:1.5;
+}
+@keyframes nw-country-pulse {
+  50% {box-shadow:0 0 13px rgba(35,174,255,.24)}
+}
+@media(max-width:760px) {
+  .nw-country-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:430px) {
+  .nw-six-country {padding:11px}
+  .nw-country-grid {gap:7px}
+  .nw-country-card {padding:9px}
+  .nw-country-name {font-size:11px}
+  .nw-country-shares strong {font-size:16px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .nw-country-card.is-recent {animation:none}
+}
+
+/* SIX COUNTRY THREAT STATUS */
+.nw-country-status {
+  display:inline-block;
+  margin-top:10px;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.55px;
+}
+.nw-country-detail {
+  display:block;
+  margin-top:5px;
+  color:#8da5b9;
+  font-size:9px;
+  line-height:1.4;
+}
+.nw-status-infected {border-color:rgba(255,70,90,.75);box-shadow:inset 0 0 18px rgba(255,45,65,.08)}
+.nw-status-infected .nw-country-status {color:#ff6478}
+.nw-status-detected {border-color:rgba(255,170,55,.65)}
+.nw-status-detected .nw-country-status {color:#ffc16b}
+.nw-status-deactivated {border-color:rgba(40,220,145,.55)}
+.nw-status-deactivated .nw-country-status {color:#62e5ad}
+.nw-status-monitoring .nw-country-status {color:#8da9c1}
+
+.nw-country-map-dot {
+  position:absolute;
+  z-index:4;
+  width:13px;
+  height:13px;
+  border:2px solid #8da9c1;
+  border-radius:50%;
+  background:#29445d;
+  transform:translate(-50%,-50%);
+}
+.nw-map-us {left:25%;top:38%}
+.nw-map-cn {left:77%;top:40%}
+.nw-map-in {left:67%;top:55%}
+.nw-map-gb {left:48%;top:34%}
+.nw-map-de {left:53%;top:38%}
+.nw-map-sg {left:72%;top:66%}
+
+.nw-country-map-dot:after {
+  content:"";
+  position:absolute;
+  inset:-5px;
+  border:1px solid currentColor;
+  border-radius:50%;
+  opacity:.5;
+}
+.nw-country-map-dot[data-status="infected"] {
+  color:#ff536b;background:#ff536b;border-color:#ff536b;
+  animation:nw-map-infected .9s infinite;
+}
+.nw-country-map-dot[data-status="detected"] {
+  color:#ffb44f;background:#ffb44f;border-color:#ffb44f;
+  animation:nw-map-detected 1.3s infinite;
+}
+.nw-country-map-dot[data-status="deactivated"] {
+  color:#42dfa0;background:#42dfa0;border-color:#42dfa0;
+}
+.nw-country-map-dot[data-status="monitoring"] {
+  color:#8da9c1;
+}
+@keyframes nw-map-infected {
+  50% {box-shadow:0 0 18px 7px rgba(255,65,85,.65)}
+}
+@keyframes nw-map-detected {
+  50% {box-shadow:0 0 15px 5px rgba(255,175,65,.55)}
+}
+@media(prefers-reduced-motion:reduce) {
+  .nw-country-map-dot {animation:none!important}
+}
+
+
+/* NIGHTWATCH COUNTRY STATUS BADGES V2 */
+.nw-country-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin-top: 12px;
+  padding: 6px 11px;
+  border: 1px solid;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .8px;
+  line-height: 1.2;
+}
+
+.nw-country-status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.nw-status-infected .nw-country-status {
+  color: #ff6478;
+  background: rgba(255, 55, 80, .13);
+  border-color: rgba(255, 75, 95, .65);
+  animation: nw-badge-infected 1s ease-in-out infinite;
+}
+
+.nw-status-detected .nw-country-status {
+  color: #ffc16b;
+  background: rgba(255, 165, 45, .12);
+  border-color: rgba(255, 175, 65, .65);
+  animation: nw-badge-detected 1.35s ease-in-out infinite;
+}
+
+.nw-status-deactivated .nw-country-status {
+  color: #62e5ad;
+  background: rgba(40, 220, 145, .12);
+  border-color: rgba(40, 220, 145, .5);
+}
+
+.nw-status-monitoring .nw-country-status {
+  color: #a4bdd2;
+  background: rgba(110, 145, 175, .12);
+  border-color: rgba(130, 165, 195, .35);
+}
+
+@keyframes nw-badge-infected {
+  50% { box-shadow: 0 0 13px rgba(255, 65, 85, .55); }
+}
+
+@keyframes nw-badge-detected {
+  50% { box-shadow: 0 0 11px rgba(255, 175, 65, .45); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nw-country-status { animation: none !important; }
+}

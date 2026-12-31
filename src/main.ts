@@ -16,8 +16,20 @@ type Catalog = {
   vulnerabilities?: Entry[];
 };
 type ShareItem = { code?: string; name?: string; share?: number };
-type RadarStats = { ok?: boolean; source?: string; origin?: ShareItem[]; target?: ShareItem[]; categories?: ShareItem[]; pairs?: Array<{from?: string; to?: string; origin?: string; target?: string; name?: string; share?: number}> };
-type FeedEvent = { id?: string; from?: {name?: string; country?: string}; to?: {name?: string; country?: string}; type?: string; feedAt?: string; sourceLabel?: string };
+type RadarStats = { ok?: boolean; source?: string; origin?: ShareItem[]; target?: ShareItem[]; categories?: ShareItem[]; pairs?: Array<{from?: string; to?: string; origin?: string; target?: string; name?: string; share?: number}>; meta?: {generatedAt?: string; observation?: string} };
+type FeedEvent = {
+  id?: string;
+  from?: {name?: string; country?: string};
+  to?: {name?: string; country?: string};
+  type?: string;
+  feedAt?: string;
+  sourceLabel?: string;
+  indicator?: string;
+  malware?: string;
+  severity?: number;
+  real?: boolean;
+  status?: string;
+};
 type Country = {
   code: string;
   name: string;
@@ -227,6 +239,99 @@ function demoCounters(): { events: number; regions: number; intensity: number } 
   };
 }
 
+
+
+function countryThreatStatus(country: {code: string; name: string}): {
+  key: string; label: string; detail: string;
+} {
+  const matches = state.feedEvents.filter(event => {
+    const time = Date.parse(event.feedAt || '');
+    if (!Number.isFinite(time) || Date.now() - time > 30 * 60 * 1000 || time > Date.now() + 5 * 60 * 1000) return false;
+
+    return [event.from?.country, event.from?.name, event.to?.country, event.to?.name]
+      .some(value => {
+        const normalized = (value || '').trim().toLowerCase();
+        return normalized === country.name.toLowerCase() || normalized === country.code.toLowerCase();
+      });
+  });
+
+  const explicit = matches.find(event =>
+    /infected|compromised|deactivated|neutralized|resolved|remediated/i.test(event.status || '')
+  );
+
+  if (explicit) {
+    const value = (explicit.status || '').toLowerCase();
+    if (/infected|compromised/.test(value)) {
+      return {key:'infected', label:'INFECTED', detail:'Source reports confirmed compromise'};
+    }
+    if (/deactivated|neutralized|resolved|remediated/.test(value)) {
+      return {key:'deactivated', label:'DEACTIVATED', detail:'Source reports threat neutralized'};
+    }
+  }
+
+  const suspicious = matches.find(event =>
+    event.real === true &&
+    /suspicious|malware|ransomware|phishing|exploit|botnet|credential|recon|ddos|attack|threat|intrusion/i
+      .test([event.type, event.indicator, event.malware].filter(Boolean).join(' '))
+  );
+
+  if (suspicious) {
+    return {key:'detected', label:'THREAT DETECTED', detail:'Fresh provider threat indicator'};
+  }
+
+  return {key:'monitoring', label:'MONITORING', detail:'No verified current status'};
+}
+
+function sixCountryActivityMarkup(): string {
+  const selected = [
+    { code: 'US', flag: '🇺🇸', name: 'United States' },
+    { code: 'CN', flag: '🇨🇳', name: 'China' },
+    { code: 'IN', flag: '🇮🇳', name: 'India' },
+    { code: 'GB', flag: '🇬🇧', name: 'United Kingdom' },
+    { code: 'DE', flag: '🇩🇪', name: 'Germany' },
+    { code: 'SG', flag: '🇸🇬', name: 'Singapore' },
+  ];
+
+  const findShare = (items: ShareItem[] | undefined, country: typeof selected[number]) => {
+    const item = items?.find(entry =>
+      entry.code?.toUpperCase() === country.code ||
+      entry.name?.toLowerCase() === country.name.toLowerCase()
+    );
+    return typeof item?.share === 'number' && Number.isFinite(item.share)
+      ? countupMarkup(item.share, 1, '%')
+      : '<strong>—</strong>';
+  };
+
+  const rows = selected.map(country => {
+    const threatStatus = countryThreatStatus(country);
+
+    return `<article class="nw-country-card nw-status-${threatStatus.key}">
+      <div class="nw-country-name"><span>${country.flag}</span><strong>${country.name}</strong></div>
+      <div class="nw-country-shares">
+        <div><small>ORIGIN SHARE</small>${findShare(state.radar?.origin, country)}</div>
+        <div><small>TARGET SHARE</small>${findShare(state.radar?.target, country)}</div>
+      </div>
+      <span class="nw-country-status">${esc(threatStatus.label)}</span><small class="nw-country-detail">${esc(threatStatus.detail)}</small>
+    </article>`;
+  }).join('');
+
+  const generated = state.radar?.meta?.generatedAt;
+  const parsed = generated ? new Date(generated) : null;
+  const snapshot = parsed && Number.isFinite(parsed.getTime())
+    ? parsed.toLocaleString()
+    : 'Date unavailable';
+
+  return `<section class="nw-six-country" aria-label="Six-country observed traffic activity">
+    <div class="nw-six-country-head">
+      <div><span class="eyebrow">COUNTRY ACTIVITY MONITOR</span>
+      <h3>Six-Country Activity</h3></div>
+      <span class="nw-country-count">06 COUNTRIES</span>
+    </div>
+    <div class="nw-country-grid">${rows}</div>
+    <p class="nw-country-note">Observed Cloudflare Radar traffic distribution — not confirmed attacks or victim counts. Source snapshot: ${esc(snapshot)}.</p>
+  </section>`;
+}
+
 function radarWidgetMarkup(): string {
   const radar = state.radar;
   const events = state.feedEvents.slice(0, 4);
@@ -249,6 +354,7 @@ function radarWidgetMarkup(): string {
       <p>Cloudflare Radar aggregates · CISA vulnerability intelligence</p></div>
       <span class="nw-demo-status">${status}</span>
     </div>
+    ${sixCountryActivityMarkup()}
     <div class="nw-radar-layout">
       <div class="nw-radar-stage">
         <div class="nw-radar-grid"></div><div class="nw-radar-sweep"></div>
@@ -262,6 +368,12 @@ function radarWidgetMarkup(): string {
             <path d="M447 158 L499 165 510 190 465 196Z"/>
           </g>
         </svg>
+        <i class="nw-country-map-dot nw-map-us" data-country="US" data-status="${countryThreatStatus({code:'US', name:'United States'}).key}" aria-label="United States status"></i>
+        <i class="nw-country-map-dot nw-map-cn" data-country="CN" data-status="${countryThreatStatus({code:'CN', name:'China'}).key}" aria-label="China status"></i>
+        <i class="nw-country-map-dot nw-map-in" data-country="IN" data-status="${countryThreatStatus({code:'IN', name:'India'}).key}" aria-label="India status"></i>
+        <i class="nw-country-map-dot nw-map-gb" data-country="GB" data-status="${countryThreatStatus({code:'GB', name:'United Kingdom'}).key}" aria-label="United Kingdom status"></i>
+        <i class="nw-country-map-dot nw-map-de" data-country="DE" data-status="${countryThreatStatus({code:'DE', name:'Germany'}).key}" aria-label="Germany status"></i>
+        <i class="nw-country-map-dot nw-map-sg" data-country="SG" data-status="${countryThreatStatus({code:'SG', name:'Singapore'}).key}" aria-label="Singapore status"></i>
         <i class="nw-threat-dot dot-one"></i><i class="nw-threat-dot dot-two"></i>
         <i class="nw-threat-dot dot-three"></i><i class="nw-threat-dot dot-four"></i>
         <i class="nw-threat-dot dot-five"></i>
@@ -432,7 +544,7 @@ function tableRows(): string {
       return (
         '<tr><td><a class="cve-link" href="https://nvd.nist.gov/vuln/detail/' +
         encodeURIComponent(item.cveID) +
-        '" target="_blank" rel="noreferrer">' +
+        '" target="_blank" rel="noopener noreferrer">' +
         esc(item.cveID) +
         ' ↗</a></td>' +
         '<td class="product-cell"><span class="product-name">' +
@@ -499,7 +611,7 @@ function countryRows(): string {
       country =>
         '<a class="cert-entry" href="' +
         esc(country.url) +
-        '" target="_blank" rel="noreferrer"><span class="cert-country">' +
+        '" target="_blank" rel="noopener noreferrer"><span class="cert-country">' +
         esc(country.name) +
         '</span><span class="cert-agency">' +
         esc(country.agency) +
@@ -519,7 +631,7 @@ function render(): void {
         : 'WAITING FOR SOURCE';
   root.innerHTML =
     '<div class="shell"><aside class="sidebar" aria-label="Main navigation">' +
-    '<div class="brand"><div class="brand-mark" aria-hidden="true">◈</div><div class="brand-copy"><div class="brand-name">NIGHTWATCH</div><div class="brand-sub">CYBER INTELLIGENCE</div></div></div><div class="nav-label">MONITOR</div>' +
+    '<div class="brand"><img class="brand-logo" src="/nightwatch-logo.png" alt="Nightwatch Cyber Intelligence" /></div><div class="nav-label">MONITOR</div>' +
     '<nav class="nav"><a class="active" href="#overview"><span class="nav-icon">⌂</span><span>Overview</span></a><a href="#demo-telemetry"><span class="nav-icon">◌</span><span>Demo stream</span></a><a href="#activity"><span class="nav-icon">◌</span><span>Global signals</span></a><a href="#vulnerabilities"><span class="nav-icon">⌁</span><span>Exploited CVEs</span></a><a href="#countries"><span class="nav-icon">◎</span><span>Country sources</span></a><a href="#sources"><span class="nav-icon">↗</span><span>Data sources</span></a></nav>' +
     '<div class="sidebar-bottom"><div class="local-note"><b>Local watchlist</b><br>Your pinned countries stay in this browser.</div><div class="side-version">PUBLIC INTEL · V1.0</div></div></aside>' +
     '<div class="main"><div class="topbar"><div class="breadcrumb"><span>THREAT DESK</span><span>/</span><strong>GLOBAL OVERVIEW</strong></div><div class="top-controls"><span class="utc-clock" id="utc-clock"></span><span class="status-pill ' +
@@ -533,7 +645,7 @@ function render(): void {
     (state.loading ? 'disabled' : '') +
     '>↻ ' +
     (state.loading ? 'Checking…' : 'Refresh intelligence') +
-    '</button><a class="button" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noreferrer">CISA catalog ↗</a><a class="button" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai%2F" target="_blank" rel="noreferrer">Share dashboard ↗</a></div></section>' +
+    '</button><a class="button" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">CISA catalog ↗</a><a class="button" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnightwatch-cyber-intelligence-0119q6.v2.appdeploy.ai%2F" target="_blank" rel="noopener noreferrer">Share dashboard ↗</a></div></section>' +
     radarWidgetMarkup() +
     '<section class="metrics" aria-label="CISA catalog summary"><article class="metric"><div class="metric-head">Known exploited <span class="metric-symbol">◉</span></div><div class="metric-value">' +
     (state.items.length ? countupValueMarkup(state.items.length) : '—') +
@@ -567,7 +679,7 @@ function render(): void {
 '<p class="map-copy">Common categories described by the map provider:</p>' +
 '<div class="attack-map-frame"><iframe src="https://cyberattackmap.net/embed.php?autoplay=1" title="Global cyber threat map powered by CyberAttackMap.net" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen"></iframe></div>' +
     mapDataMarkup() +
-'<p class="map-attribution">Map powered by <a href="https://cyberattackmap.net/" target="_blank" rel="noreferrer">CyberAttackMap.net</a> · aggregated provider telemetry.</p>' +
+'<p class="map-attribution">Map powered by <a href="https://cyberattackmap.net/" target="_blank" rel="noopener noreferrer">CyberAttackMap.net</a> · aggregated provider telemetry.</p>' +
 '<div class="attack-types" aria-label="Common attack categories shown by the provider">' +
 '<article class="attack-type"><span>01</span><div><strong>DDoS patterns</strong><p>Traffic floods that can overwhelm online services.</p></div></article>' +
 '<article class="attack-type"><span>02</span><div><strong>Network scanning</strong><p>Automated checks for exposed or vulnerable systems.</p></div></article>' +
@@ -575,7 +687,7 @@ function render(): void {
 '<article class="attack-type"><span>04</span><div><strong>Malware traffic</strong><p>Signals tied to malware delivery or communication.</p></div></article>' +
 '</div>' +
 '<p class="disclosure">These are common provider categories, not confirmation that each attack is happening right now. The provider says its map may include supplemental visualization data, so use it as context rather than an incident monitor.</p>' +
-'<div class="provider-links"><a class="provider-link" href="https://threatmap.checkpoint.com/" target="_blank" rel="noreferrer"><span>◌</span> Check Point map ↗</a><a class="provider-link" href="https://radar.cloudflare.com/" target="_blank" rel="noreferrer"><span>◉</span> Cloudflare Radar ↗</a></div>' +
+'<div class="provider-links"><a class="provider-link" href="https://threatmap.checkpoint.com/" target="_blank" rel="noopener noreferrer"><span>◌</span> Check Point map ↗</a><a class="provider-link" href="https://radar.cloudflare.com/" target="_blank" rel="noopener noreferrer"><span>◉</span> Cloudflare Radar ↗</a></div>' +
 '</div></article></div></section>' +
     '<section class="section" id="vulnerabilities"><div class="section-head"><div><div class="section-kicker">Prioritized vulnerability intelligence</div><h2 class="section-title">Known exploited vulnerabilities</h2><p class="section-sub">CISA entries follow its publication schedule; this dashboard checks the feed every minute.</p></div><span class="period-chip">' +
     (state.items.length ? 'CATALOG LIVE' : 'LIVE FEED') +
@@ -613,15 +725,15 @@ function render(): void {
     countryRows() +
     '</div><div class="cert-note">These links lead to official agencies. Availability and publication schedules vary by country.</div></article></div></section>' +
     '<section class="section" id="sources"><div class="section-head"><div><div class="section-kicker">Evidence & methodology</div><h2 class="section-title">Sources behind the dashboard</h2><p class="section-sub">Each source measures a different part of the threat landscape.</p></div></div><div class="sources-grid">' +
-    '<a class="source-card" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noreferrer"><div class="source-card-head"><span class="source-type">EXPLOITED CVEs</span><span class="source-arrow">↗</span></div><div class="source-name">CISA KEV catalog</div><div class="source-desc">Vulnerabilities CISA identifies as exploited in the wild. Powers the counts, chart, and table above.</div><div class="source-status"><i class="status-dot"></i><span>' +
+    '<a class="source-card" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer"><div class="source-card-head"><span class="source-type">EXPLOITED CVEs</span><span class="source-arrow">↗</span></div><div class="source-name">CISA KEV catalog</div><div class="source-desc">Vulnerabilities CISA identifies as exploited in the wild. Powers the counts, chart, and table above.</div><div class="source-status"><i class="status-dot"></i><span>' +
     (state.error
       ? 'SOURCE UNAVAILABLE'
       : state.items.length
         ? 'LIVE FEED CONNECTED'
         : 'CHECKING PUBLIC FEED') +
     '</span></div></a>' +
-    '<a class="source-card" href="https://threatmap.checkpoint.com/" target="_blank" rel="noreferrer"><div class="source-card-head"><span class="source-type">THREAT MAP</span><span class="source-arrow">↗</span></div><div class="source-name">Check Point Live Threat Map</div><div class="source-desc">A provider view of activity observed by its security telemetry. Open the map for current visualized signals.</div><div class="source-status"><i class="status-dot"></i>PROVIDER VIEW</div></a>' +
-    '<a class="source-card" href="https://radar.cloudflare.com/" target="_blank" rel="noreferrer"><div class="source-card-head"><span class="source-type">INTERNET TRENDS</span><span class="source-arrow">↗</span></div><div class="source-name">Cloudflare Radar</div><div class="source-desc">Global internet traffic, security, and network trends reported from Cloudflare observability.</div><div class="source-status"><i class="status-dot"></i>PROVIDER VIEW</div></a></div></section>' +
+    '<a class="source-card" href="https://threatmap.checkpoint.com/" target="_blank" rel="noopener noreferrer"><div class="source-card-head"><span class="source-type">THREAT MAP</span><span class="source-arrow">↗</span></div><div class="source-name">Check Point Live Threat Map</div><div class="source-desc">A provider view of activity observed by its security telemetry. Open the map for current visualized signals.</div><div class="source-status"><i class="status-dot"></i>PROVIDER VIEW</div></a>' +
+    '<a class="source-card" href="https://radar.cloudflare.com/" target="_blank" rel="noopener noreferrer"><div class="source-card-head"><span class="source-type">INTERNET TRENDS</span><span class="source-arrow">↗</span></div><div class="source-name">Cloudflare Radar</div><div class="source-desc">Global internet traffic, security, and network trends reported from Cloudflare observability.</div><div class="source-status"><i class="status-dot"></i>PROVIDER VIEW</div></a></div></section>' +
     '<footer class="footer"><strong>Nightwatch · Open-source signal desk</strong><span>Public feeds can be delayed or unavailable. No public dashboard sees every attack, and country attribution depends on source coverage.</span></footer></main></div></div>';
   updateClock();
   bindEvents();
